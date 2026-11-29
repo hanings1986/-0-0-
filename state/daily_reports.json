@@ -12297,6 +12297,102 @@
     "first_goal_minute": 90,
     "first_goal_team": "MC Alger",
     "recorded_at": "2026-11-29T02:33:31.321066+00:00"
+   },
+   {
+    "match": "C.D. Platense at CD FAS",
+    "league": "Salvadoran Primera",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "CD FAS",
+    "recorded_at": "2026-11-29T10:58:33.001263+00:00"
+   },
+   {
+    "match": "Internacional Santa Tecla at Águila",
+    "league": "3943",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 70,
+    "first_goal_team": "Internacional Santa Tecla",
+    "recorded_at": "2026-11-29T10:58:33.001263+00:00"
+   },
+   {
+    "match": "FC Eindhoven at FC Volendam",
+    "league": "Keuken Kampioen Divisie",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T10:58:33.001263+00:00"
+   },
+   {
+    "match": "V-Varen Nagasaki at Mito Hollyhock",
+    "league": "Japanese J1 League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 91,
+    "first_goal_team": "Mito Hollyhock",
+    "recorded_at": "2026-11-29T10:58:33.001263+00:00"
+   },
+   {
+    "match": "Columbus Crew at Inter Miami CF",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T10:58:33.001263+00:00"
+   },
+   {
+    "match": "Charlotte FC at Chicago Fire FC",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T10:58:33.001263+00:00"
+   },
+   {
+    "match": "FC Cincinnati at Nashville SC",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T10:58:33.001263+00:00"
+   },
+   {
+    "match": "Real Salt Lake at Vancouver Whitecaps",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T10:58:33.001263+00:00"
    }
   ],
   "generated_at": null
