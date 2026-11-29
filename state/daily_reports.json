@@ -12396,5 +12396,155 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-11-30": {
+  "date": "2026-11-30",
+  "rows": [
+   {
+    "match": "Napoli at Sassuolo",
+    "league": "Serie A",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "Sochaux at Saint-Die Kellermann",
+    "league": "Coupe de France",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "Racing Besancon at Biesheim",
+    "league": "Coupe de France",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "Dinamo Moscow at Krylia Sovetov",
+    "league": "Russian Premier",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "Castellón at Mallorca",
+    "league": "LALIGA 2",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "Arminia Bielefeld at SpVgg Greuther Fürth",
+    "league": "2. Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "VfL Wolfsburg at TSV Eintracht Braunschweig",
+    "league": "2. Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 80,
+    "first_goal_team": "VfL Wolfsburg",
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "TSV Hartberg at SV Josko Ried",
+    "league": "Austrian Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "Örgryte IS at Degerfors IF",
+    "league": "Swedish Allsvenskan",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:2",
+    "goal_after_70": true,
+    "first_goal_minute": 75,
+    "first_goal_team": "Örgryte IS",
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "IK Sirius at IFK Göteborg",
+    "league": "Swedish Allsvenskan",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 87,
+    "first_goal_team": "IK Sirius",
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "AC Horsens at Randers FC",
+    "league": "Danish Superliga",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 85,
+    "first_goal_team": "Randers FC",
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   },
+   {
+    "match": "FC Midtjylland at F.C. København",
+    "league": "Danish Superliga",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-11-29T19:08:56.156013+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
