@@ -12687,6 +12687,42 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-11-30T01:22:07.516330+00:00"
+   },
+   {
+    "match": "Gimnasia La Plata at Boca Juniors",
+    "league": "Argentine LPF",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 97,
+    "first_goal_team": "Boca Juniors",
+    "recorded_at": "2026-11-30T10:28:35.146905+00:00"
+   },
+   {
+    "match": "Once Caldas at Independiente Medellín",
+    "league": "650",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 80,
+    "first_goal_team": "Independiente Medellín",
+    "recorded_at": "2026-11-30T10:28:35.329669+00:00"
+   },
+   {
+    "match": "San Antonio Bulo Bulo at Blooming",
+    "league": "620",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "2:0",
+    "goal_after_70": true,
+    "first_goal_minute": 74,
+    "first_goal_team": "Blooming",
+    "recorded_at": "2026-11-30T10:28:35.518736+00:00"
    }
   ],
   "generated_at": null
