@@ -12825,6 +12825,18 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-11-30T23:38:09.530283+00:00"
+   },
+   {
+    "match": "Lebanon at Singapore",
+    "league": "Women's International Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-01T12:15:38.660139+00:00"
    }
   ],
   "generated_at": null

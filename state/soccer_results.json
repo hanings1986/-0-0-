@@ -1,55 +1,5 @@
 [
  {
-  "league_id": "3907",
-  "league_name": "3907",
-  "match": "SV Josko Ried at Wolfsberger",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-11-22",
-  "recorded_at": "2026-11-22T16:42:57.692018+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3955",
-  "league_name": "3955",
-  "match": "Atromitos at Levadiakos",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-11-22",
-  "recorded_at": "2026-11-22T16:42:57.692018+00:00",
-  "backstop": true
- },
- {
-  "league_id": "5697",
-  "league_name": "FIFA U-17 World Cup",
-  "match": "Australia U17 at Denmark U17",
-  "final": "0:0",
-  "goal_after_70": false,
-  "date": "2026-11-22",
-  "recorded_at": "2026-11-22T16:42:57.692018+00:00",
-  "backstop": true
- },
- {
-  "league_id": "5697",
-  "league_name": "5697",
-  "match": "Panama U17 at Greece U17",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-11-22",
-  "recorded_at": "2026-11-22T16:42:57.692018+00:00",
-  "backstop": true
- },
- {
-  "league_id": "5697",
-  "league_name": "FIFA U-17 World Cup",
-  "match": "Uganda U17 at Ecuador U17",
-  "final": "0:0",
-  "goal_after_70": false,
-  "date": "2026-11-22",
-  "recorded_at": "2026-11-22T16:42:57.692018+00:00",
-  "backstop": true
- },
- {
   "league_id": "5697",
   "league_name": "FIFA U-17 World Cup",
   "match": "Saudi Arabia U17 at France U17",
@@ -7977,6 +7927,56 @@
   "goal_after_70": false,
   "date": "2026-11-30",
   "recorded_at": "2026-11-30T23:38:09.530283+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3923",
+  "league_name": "3923",
+  "match": "Malawi at Thailand",
+  "final": "2:8",
+  "goal_after_70": true,
+  "date": "2026-12-01",
+  "recorded_at": "2026-12-01T12:15:38.660139+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3923",
+  "league_name": "Women's International Friendly",
+  "match": "Lebanon at Singapore",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-01",
+  "recorded_at": "2026-12-01T12:15:38.660139+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3902",
+  "league_name": "3902",
+  "match": "Cong An Ha Noi at Kashiwa Reysol",
+  "final": "5:0",
+  "goal_after_70": true,
+  "date": "2026-12-01",
+  "recorded_at": "2026-12-01T12:15:38.660139+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3902",
+  "league_name": "3902",
+  "match": "Shanghai Port FC at Pohang Steelers",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-01",
+  "recorded_at": "2026-12-01T12:15:38.660139+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3902",
+  "league_name": "3902",
+  "match": "Newcastle Jets at Vissel Kobe",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-01",
+  "recorded_at": "2026-12-01T12:15:38.660139+00:00",
   "backstop": true
  }
 ]
