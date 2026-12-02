@@ -12840,5 +12840,95 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-02": {
+  "date": "2026-12-02",
+  "rows": [
+   {
+    "match": "Columbus Crew at Inter Miami CF",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-02T10:59:55.353037+00:00"
+   },
+   {
+    "match": "Charlotte FC at Chicago Fire FC",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-02T10:59:55.353037+00:00"
+   },
+   {
+    "match": "Portland Timbers at FC Dallas",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-02T10:59:55.353037+00:00"
+   },
+   {
+    "match": "FC Cincinnati at Nashville SC",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-02T10:59:55.353037+00:00"
+   },
+   {
+    "match": "Real Salt Lake at Vancouver Whitecaps",
+    "league": "MLS",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-02T10:59:55.353037+00:00"
+   },
+   {
+    "match": "Indonesia at Bhutan",
+    "league": "Women's International Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-02T10:59:55.353037+00:00"
+   },
+   {
+    "match": "AEK Athens at Olympiacos",
+    "league": "Greek Super League",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-02T10:59:55.353037+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }

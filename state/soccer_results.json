@@ -1,35 +1,5 @@
 [
  {
-  "league_id": "5697",
-  "league_name": "FIFA U-17 World Cup",
-  "match": "Saudi Arabia U17 at France U17",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-11-22",
-  "recorded_at": "2026-11-22T16:42:57.692018+00:00",
-  "backstop": true
- },
- {
-  "league_id": "5697",
-  "league_name": "5697",
-  "match": "New Caledonia U17 at South Korea U17",
-  "final": "6:0",
-  "goal_after_70": true,
-  "date": "2026-11-22",
-  "recorded_at": "2026-11-22T16:42:57.692018+00:00",
-  "backstop": true
- },
- {
-  "league_id": "19945",
-  "league_name": "19945",
-  "match": "ADO Den Haag at Heerenveen",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-11-22",
-  "recorded_at": "2026-11-22T16:42:57.692018+00:00",
-  "backstop": true
- },
- {
   "league_id": "3945",
   "league_name": "3945",
   "match": "IF Elfsborg at BK Häcken",
@@ -7977,6 +7947,36 @@
   "goal_after_70": true,
   "date": "2026-12-01",
   "recorded_at": "2026-12-01T12:15:38.660139+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3923",
+  "league_name": "Women's International Friendly",
+  "match": "Indonesia at Bhutan",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-02",
+  "recorded_at": "2026-12-02T10:59:55.353037+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3923",
+  "league_name": "3923",
+  "match": "Colombia at Australia",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-02",
+  "recorded_at": "2026-12-02T10:59:55.353037+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3955",
+  "league_name": "Greek Super League",
+  "match": "AEK Athens at Olympiacos",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-02",
+  "recorded_at": "2026-12-02T10:59:55.353037+00:00",
   "backstop": true
  }
 ]
