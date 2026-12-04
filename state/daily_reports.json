@@ -13017,6 +13017,78 @@
     "first_goal_minute": 91,
     "first_goal_team": "France U17",
     "recorded_at": "2026-12-04T17:12:09.010787+00:00"
+   },
+   {
+    "match": "Dynamo Dresden at Arminia Bielefeld",
+    "league": "2. Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-04T23:58:24.772948+00:00"
+   },
+   {
+    "match": "Sampdoria at Pisa",
+    "league": "Italian Serie B",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "2:0",
+    "goal_after_70": true,
+    "first_goal_minute": 83,
+    "first_goal_team": "Pisa",
+    "recorded_at": "2026-12-04T23:58:24.772948+00:00"
+   },
+   {
+    "match": "Sochaux at Dijon FCO",
+    "league": "Ligue 2",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-04T23:58:24.772948+00:00"
+   },
+   {
+    "match": "Azam FC at Durban City",
+    "league": "CAF Confederation Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "Azam FC",
+    "recorded_at": "2026-12-04T23:58:24.772948+00:00"
+   },
+   {
+    "match": "Chippa United at Marumo Gallants",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 91,
+    "first_goal_team": "Marumo Gallants",
+    "recorded_at": "2026-12-04T23:58:24.772948+00:00"
+   },
+   {
+    "match": "AEK Athens at Olympiacos",
+    "league": "Greek Super League",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-04T23:58:24.772948+00:00"
    }
   ],
   "generated_at": null
