@@ -12984,5 +12984,23 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "rows": [
+   {
+    "match": "AEK Athens at Olympiacos",
+    "league": "Greek Super League",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-04T08:19:29.037381+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
