@@ -13002,5 +13002,23 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "rows": [
+   {
+    "match": "France U17 at Serbia U17",
+    "league": "FIFA U-17 World Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 91,
+    "first_goal_team": "France U17",
+    "recorded_at": "2026-12-04T17:12:09.010787+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
