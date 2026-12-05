@@ -13104,5 +13104,71 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-06": {
+  "date": "2026-12-06",
+  "rows": [
+   {
+    "match": "FC Cologne at FC Augsburg",
+    "league": "Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "2:0",
+    "goal_after_70": true,
+    "first_goal_minute": 75,
+    "first_goal_team": "FC Augsburg",
+    "recorded_at": "2026-12-05T16:32:42.618924+00:00"
+   },
+   {
+    "match": "Moldova at Montenegro",
+    "league": "Women's International Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-05T16:32:42.618924+00:00"
+   },
+   {
+    "match": "Perth Glory FC at Western Sydney Wanderers FC",
+    "league": "A-League Men",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 71,
+    "first_goal_team": "Western Sydney Wanderers FC",
+    "recorded_at": "2026-12-05T16:32:42.618924+00:00"
+   },
+   {
+    "match": "Mumbai City FC at FC GOA",
+    "league": "Indian Super League",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "2:0",
+    "goal_after_70": true,
+    "first_goal_minute": 77,
+    "first_goal_team": "FC GOA",
+    "recorded_at": "2026-12-05T16:32:42.618924+00:00"
+   },
+   {
+    "match": "RSB Berkane at Orlando Pirates",
+    "league": "CAF Champions League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-05T16:32:42.618924+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
