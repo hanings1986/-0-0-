@@ -13311,6 +13311,30 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-06T03:46:53.165354+00:00"
+   },
+   {
+    "match": "Yokohama F. Marinos at Gamba Osaka",
+    "league": "Japanese J1 League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T12:41:32.984685+00:00"
+   },
+   {
+    "match": "Fagiano Okayama at Machida Zelvia",
+    "league": "Japanese J1 League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "Fagiano Okayama",
+    "recorded_at": "2026-12-06T12:41:32.984685+00:00"
    }
   ],
   "generated_at": null

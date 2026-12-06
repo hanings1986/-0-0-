@@ -1,85 +1,5 @@
 [
  {
-  "league_id": "2466",
-  "league_name": "2466",
-  "match": "Al-Rayyan SC at Al-Faisaly SC",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-11-25",
-  "recorded_at": "2026-11-25T21:57:18.867050+00:00",
-  "backstop": true
- },
- {
-  "league_id": "2466",
-  "league_name": "2466",
-  "match": "Arkadag FK at Al-Muharraq SC",
-  "final": "2:4",
-  "goal_after_70": true,
-  "date": "2026-11-25",
-  "recorded_at": "2026-11-25T21:57:18.867050+00:00",
-  "backstop": true
- },
- {
-  "league_id": "2466",
-  "league_name": "2466",
-  "match": "Al Wahda FC at Kuwait SC",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-11-25",
-  "recorded_at": "2026-11-25T21:57:18.867050+00:00",
-  "backstop": true
- },
- {
-  "league_id": "2466",
-  "league_name": "AFC Champions League Two",
-  "match": "Al-Nahda Club at Al Taawoun",
-  "final": "0:0",
-  "goal_after_70": false,
-  "date": "2026-11-25",
-  "recorded_at": "2026-11-25T21:57:18.867050+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "Italian Serie B",
-  "match": "US Avellino at Cremonese",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-11-25",
-  "recorded_at": "2026-11-25T21:57:18.867050+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Arezzo at Mantova",
-  "final": "3:0",
-  "goal_after_70": true,
-  "date": "2026-11-25",
-  "recorded_at": "2026-11-25T21:57:18.867050+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Sampdoria at Padova",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-11-25",
-  "recorded_at": "2026-11-25T21:57:18.867050+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Modena at Pisa",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-11-25",
-  "recorded_at": "2026-11-25T21:57:18.867050+00:00",
-  "backstop": true
- },
- {
   "league_id": "5697",
   "league_name": "5697",
   "match": "South Korea U17 at Ecuador U17",
@@ -7981,5 +7901,83 @@
   "date": "2026-12-06",
   "recorded_at": "2026-12-06T03:46:53.165354+00:00",
   "backstop": true
+ },
+ {
+  "league_id": "3906",
+  "league_name": "3906",
+  "match": "Melbourne Victory at Sydney FC",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-06",
+  "recorded_at": "2026-12-06T12:41:32.984685+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3946",
+  "league_name": "3946",
+  "match": "Kocaelispor at Erzurum BB",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-06",
+  "recorded_at": "2026-12-06T12:41:32.984685+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "750",
+  "league_name": "750",
+  "match": "Vissel Kobe at Sanfrecce Hiroshima",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-06",
+  "recorded_at": "2026-12-06T12:41:32.984685+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "750",
+  "league_name": "Japanese J1 League",
+  "match": "Yokohama F. Marinos at Gamba Osaka",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-06",
+  "recorded_at": "2026-12-06T12:41:32.984685+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "750",
+  "league_name": "750",
+  "match": "Avispa Fukuoka at Kashiwa Reysol",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-06",
+  "recorded_at": "2026-12-06T12:41:32.984685+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "750",
+  "league_name": "Japanese J1 League",
+  "match": "Fagiano Okayama at Machida Zelvia",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-06",
+  "recorded_at": "2026-12-06T12:41:32.984685+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3906",
+  "league_name": "3906",
+  "match": "Adelaide United FC at Wellington Phoenix",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-06",
+  "recorded_at": "2026-12-06T12:41:36.841711+00:00"
+ },
+ {
+  "league_id": "3943",
+  "league_name": "3943",
+  "match": "Isidro Metapán at CD FAS",
+  "final": "3:0",
+  "goal_after_70": true,
+  "date": "2026-12-06",
+  "recorded_at": "2026-12-06T12:41:36.841737+00:00"
  }
 ]
