@@ -13287,6 +13287,30 @@
     "first_goal_minute": 71,
     "first_goal_team": "Sekhukhune United FC",
     "recorded_at": "2026-12-05T22:50:45.777921+00:00"
+   },
+   {
+    "match": "Audax Italiano at La Serena",
+    "league": "Chilean Primera",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T03:46:53.165354+00:00"
+   },
+   {
+    "match": "Universidad Católica (Quito) at Aucas",
+    "league": "LigaPro Ecuador",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T03:46:53.165354+00:00"
    }
   ],
   "generated_at": null
