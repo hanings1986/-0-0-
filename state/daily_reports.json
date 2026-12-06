@@ -13338,5 +13338,131 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-07": {
+  "date": "2026-12-07",
+  "rows": [
+   {
+    "match": "Barnet at Plymouth Parkway",
+    "league": "English FA Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 112,
+    "first_goal_team": "Barnet",
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Excelsior at ADO Den Haag",
+    "league": "Eredivisie",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Vitória de Guimaraes at Estoril",
+    "league": "Liga Portugal",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Eyupspor at Genclerbirligi",
+    "league": "Turkish Super Lig",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Albacete at Ceuta",
+    "league": "LALIGA 2",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Granada at Sporting Gijón",
+    "league": "LALIGA 2",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Austria Vienna at SK Sturm Graz",
+    "league": "Austrian Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 75,
+    "first_goal_team": "SK Sturm Graz",
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Lyngby Boldklub at FC Nordsjælland",
+    "league": "Danish Superliga",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Simba SC at Colombe Sportiv Du Dja Et Lobo",
+    "league": "CAF Champions League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   },
+   {
+    "match": "Al Ahly at ASKO Kara",
+    "league": "CAF Confederation Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:2",
+    "goal_after_70": true,
+    "first_goal_minute": 85,
+    "first_goal_team": "Al Ahly",
+    "recorded_at": "2026-12-06T20:58:28.830107+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
