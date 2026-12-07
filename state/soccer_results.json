@@ -1,15 +1,5 @@
 [
  {
-  "league_id": "715",
-  "league_name": "715",
-  "match": "C.D. Nacional at Maritimo",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-11-27",
-  "recorded_at": "2026-11-27T23:20:05.671459+00:00",
-  "backstop": true
- },
- {
   "league_id": "3946",
   "league_name": "3946",
   "match": "Konyaspor at Alanyaspor",
@@ -7980,6 +7970,16 @@
   "goal_after_70": true,
   "date": "2026-12-07",
   "recorded_at": "2026-12-07T02:26:37.320313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "745",
+  "league_name": "745",
+  "match": "Boca Juniors at Rosario Central",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2026-12-07",
+  "recorded_at": "2026-12-07T11:59:23.168890+00:00",
   "backstop": true
  }
 ]
