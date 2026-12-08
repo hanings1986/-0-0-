@@ -1,25 +1,5 @@
 [
  {
-  "league_id": "18969",
-  "league_name": "18969",
-  "match": "El Salvador at United States",
-  "final": "8:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T04:49:01.021761+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3923",
-  "league_name": "3923",
-  "match": "Dominican Republic at Peru",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T04:49:01.021761+00:00",
-  "backstop": true
- },
- {
   "league_id": "3923",
   "league_name": "3923",
   "match": "Uruguay at Bolivia",
@@ -7983,6 +7963,26 @@
   "goal_after_70": true,
   "date": "2026-12-08",
   "recorded_at": "2026-12-08T01:50:41.838206+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18505",
+  "league_name": "18505",
+  "match": "Rajasthan United FC at Dempo Sports Club",
+  "final": "3:0",
+  "goal_after_70": true,
+  "date": "2026-12-08",
+  "recorded_at": "2026-12-08T13:01:37.202878+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3937",
+  "league_name": "South African Premiership",
+  "match": "Stellenbosch at Orlando Pirates",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-08",
+  "recorded_at": "2026-12-08T13:01:37.202878+00:00",
   "backstop": true
  }
 ]
