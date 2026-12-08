@@ -13512,5 +13512,95 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "rows": [
+   {
+    "match": "Al Kholood at Abha",
+    "league": "21231",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 70,
+    "first_goal_team": "Abha",
+    "recorded_at": "2026-12-08T01:50:41.838206+00:00"
+   },
+   {
+    "match": "Al Ain at Al Hilal",
+    "league": "AFC Champions League Elite",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "Al Hilal",
+    "recorded_at": "2026-12-08T01:50:41.838206+00:00"
+   },
+   {
+    "match": "Neftchi Fergana at Esteghlal FC",
+    "league": "AFC Champions League Elite",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 77,
+    "first_goal_team": "Esteghlal FC",
+    "recorded_at": "2026-12-08T01:50:41.838206+00:00"
+   },
+   {
+    "match": "France U17 at Japan U17",
+    "league": "5697",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 85,
+    "first_goal_team": "France U17",
+    "recorded_at": "2026-12-08T01:50:41.838206+00:00"
+   },
+   {
+    "match": "Brazil U17 at Italy U17",
+    "league": "FIFA U-17 World Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-08T01:50:41.838206+00:00"
+   },
+   {
+    "match": "TOP Oss at Jong AZ",
+    "league": "Keuken Kampioen Divisie",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 70,
+    "first_goal_team": "Jong AZ",
+    "recorded_at": "2026-12-08T01:50:41.838206+00:00"
+   },
+   {
+    "match": "Real Potosí at Blooming",
+    "league": "Bolivian Liga Profesional",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:2",
+    "goal_after_70": true,
+    "first_goal_minute": 83,
+    "first_goal_team": "Real Potosí",
+    "recorded_at": "2026-12-08T01:50:41.838206+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
