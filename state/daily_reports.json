@@ -13614,5 +13614,47 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-09": {
+  "date": "2026-12-09",
+  "rows": [
+   {
+    "match": "Sporting CP at AS Roma",
+    "league": "UEFA Champions League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-09T00:03:52.032029+00:00"
+   },
+   {
+    "match": "Wolverhampton Wanderers at Queens Park Rangers",
+    "league": "EFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 81,
+    "first_goal_team": "Wolverhampton Wanderers",
+    "recorded_at": "2026-12-09T00:03:52.032029+00:00"
+   },
+   {
+    "match": "Exeter City at Cambridge United",
+    "league": "EFL Trophy",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 92,
+    "first_goal_team": "Cambridge United",
+    "recorded_at": "2026-12-09T00:03:52.032029+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
