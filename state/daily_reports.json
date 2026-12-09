@@ -13653,6 +13653,30 @@
     "first_goal_minute": 92,
     "first_goal_team": "Cambridge United",
     "recorded_at": "2026-12-09T00:03:52.032029+00:00"
+   },
+   {
+    "match": "Alianza Lima at Universitario",
+    "league": "670",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 91,
+    "first_goal_team": "Alianza Lima",
+    "recorded_at": "2026-12-09T11:12:53.985875+00:00"
+   },
+   {
+    "match": "Samaleswari SC at Mohammedan SC",
+    "league": "Indian Football League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-09T11:12:53.985875+00:00"
    }
   ],
   "generated_at": null
