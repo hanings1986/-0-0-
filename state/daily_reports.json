@@ -13680,5 +13680,71 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-10": {
+  "date": "2026-12-10",
+  "rows": [
+   {
+    "match": "Como at Real Betis",
+    "league": "UEFA Champions League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-10T01:35:04.360757+00:00"
+   },
+   {
+    "match": "Portsmouth at Preston North End",
+    "league": "EFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 84,
+    "first_goal_team": "Portsmouth",
+    "recorded_at": "2026-12-10T01:35:04.360757+00:00"
+   },
+   {
+    "match": "Al-Muharraq SC at Gol Gohar Sirjan FC",
+    "league": "AFC Champions League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-10T01:35:04.360757+00:00"
+   },
+   {
+    "match": "Kuwait SC at Al-Khaldiya SC",
+    "league": "AFC Champions League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-10T01:35:04.360757+00:00"
+   },
+   {
+    "match": "Samaleswari SC at Mohammedan SC",
+    "league": "18505",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-10T01:35:04.360757+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
