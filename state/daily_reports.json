@@ -13777,5 +13777,23 @@
    "early_goal": 0,
    "goal_rate": 14.3
   }
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "rows": [
+   {
+    "match": "Club Olimpia at Sol de América",
+    "league": "Paraguayan Supercopa",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-11T08:00:21.525156+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }

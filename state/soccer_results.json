@@ -2,26 +2,6 @@
  {
   "league_id": "3959",
   "league_name": "3959",
-  "match": "Partick Thistle at Elgin City",
-  "final": "1:4",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Cove Rangers at Inverness Caledonian Thistle",
-  "final": "5:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
   "match": "Hamilton Academical at Montrose",
   "final": "2:3",
   "goal_after_70": true,
@@ -7983,6 +7963,26 @@
   "goal_after_70": true,
   "date": "2026-12-10",
   "recorded_at": "2026-12-10T15:58:53.781191+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18992",
+  "league_name": "18992",
+  "match": "Sydney FC  at Adelaide United ",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-11",
+  "recorded_at": "2026-12-11T08:00:21.525156+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "20526",
+  "league_name": "Paraguayan Supercopa",
+  "match": "Club Olimpia at Sol de América",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-11",
+  "recorded_at": "2026-12-11T08:00:21.525156+00:00",
   "backstop": true
  }
 ]
