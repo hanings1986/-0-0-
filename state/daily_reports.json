@@ -13849,5 +13849,83 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-13": {
+  "date": "2026-12-13",
+  "rows": [
+   {
+    "match": "Venezia at Cagliari",
+    "league": "Serie A",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-12T16:00:20.458100+00:00"
+   },
+   {
+    "match": "Melbourne City at Perth Glory",
+    "league": "A-League Women",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-12T16:00:20.458100+00:00"
+   },
+   {
+    "match": "Al Taawoun at Neom SC",
+    "league": "Saudi Pro League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-12T16:00:20.458100+00:00"
+   },
+   {
+    "match": "Benevento at Mantova",
+    "league": "Italian Serie B",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 73,
+    "first_goal_team": "Mantova",
+    "recorded_at": "2026-12-12T16:00:20.458100+00:00"
+   },
+   {
+    "match": "Grenoble at Red Star FC 93",
+    "league": "Ligue 2",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 95,
+    "first_goal_team": "Red Star FC 93",
+    "recorded_at": "2026-12-12T16:00:20.458100+00:00"
+   },
+   {
+    "match": "Grimsby Town at Chesterfield",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "Chesterfield",
+    "recorded_at": "2026-12-12T16:00:20.458100+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
