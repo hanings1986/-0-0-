@@ -13795,5 +13795,59 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-12": {
+  "date": "2026-12-12",
+  "rows": [
+   {
+    "match": "Sevilla at Elche",
+    "league": "LALIGA",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-12T01:26:00.647313+00:00"
+   },
+   {
+    "match": "Oud-Heverlee Leuven at Racing Genk",
+    "league": "Belgian Pro League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:2",
+    "goal_after_70": true,
+    "first_goal_minute": 79,
+    "first_goal_team": "Oud-Heverlee Leuven",
+    "recorded_at": "2026-12-12T01:26:00.647313+00:00"
+   },
+   {
+    "match": "1. FC Nürnberg at 1. FC Magdeburg",
+    "league": "2. Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "1. FC Magdeburg",
+    "recorded_at": "2026-12-12T01:26:00.647313+00:00"
+   },
+   {
+    "match": "Club Olimpia at Sol de América",
+    "league": "Paraguayan Supercopa",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-12T01:26:00.647313+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }

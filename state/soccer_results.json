@@ -1,415 +1,5 @@
 [
  {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Hamilton Academical at Montrose",
-  "final": "2:3",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "Scottish Cup",
-  "match": "Airdrieonians at Musselburgh Athletic",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Edinburgh City at Peterhead",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Dunfermline Athletic at Queen of the South",
-  "final": "1:5",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Spartans FC at Queen's Park",
-  "final": "4:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Cumbernauld Colts at Renfrew",
-  "final": "0:4",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Brora Rangers at Ross County",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "East Fife at Stenhousemuir",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Clachnacuddin at Stranraer",
-  "final": "0:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Alloa Athletic at Threave Rovers",
-  "final": "1:5",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3959",
-  "league_name": "3959",
-  "match": "Raith Rovers at Troon",
-  "final": "0:3",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "21231",
-  "league_name": "21231",
-  "match": "Al Nassr at Al Hazem",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "21231",
-  "league_name": "21231",
-  "match": "Al Hilal at Al Ettifaq",
-  "final": "1:3",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "21231",
-  "league_name": "21231",
-  "match": "Al Taawoun at Al Ahli",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "715",
-  "league_name": "715",
-  "match": "Santa Clara at Moreirense",
-  "final": "0:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "715",
-  "league_name": "715",
-  "match": "Alverca at Académico de Viseu",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3946",
-  "league_name": "3946",
-  "match": "Genclerbirligi at Samsunspor",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3946",
-  "league_name": "3946",
-  "match": "Amed SFK at Gaziantep FK",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "19834",
-  "league_name": "19834",
-  "match": "PK-35 at Espoon Palloseura",
-  "final": "4:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3939",
-  "league_name": "3939",
-  "match": "Zenit St Petersburg at CSKA Moscow",
-  "final": "1:4",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3939",
-  "league_name": "3939",
-  "match": "Akhmat Grozny at FC Baltika Kaliningrad",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3901",
-  "league_name": "3901",
-  "match": "RAAL La Louvière at KVC Westerlo",
-  "final": "0:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3901",
-  "league_name": "3901",
-  "match": "KV Mechelen at Cercle Brugge KSV",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3921",
-  "league_name": "3921",
-  "match": "FC Andorra at Las Palmas",
-  "final": "4:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3921",
-  "league_name": "3921",
-  "match": "Tenerife at Albacete",
-  "final": "4:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3921",
-  "league_name": "3921",
-  "match": "Girona at Eldense",
-  "final": "3:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3921",
-  "league_name": "3921",
-  "match": "Burgos at Eibar",
-  "final": "3:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Virtus Entella at Ascoli",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Juve Stabia at Carrarese",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Hellas Verona at Empoli",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Cesena at Vicenza",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Benevento at Palermo",
-  "final": "3:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3907",
-  "league_name": "3907",
-  "match": "Wolfsberger at Austria Vienna",
-  "final": "4:1",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3907",
-  "league_name": "3907",
-  "match": "Rapid Vienna at Austria Lustenau",
-  "final": "2:3",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3955",
-  "league_name": "3955",
-  "match": "Panetolikos at Iraklis",
-  "final": "3:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3955",
-  "league_name": "3955",
-  "match": "Kalamata at Kifisia",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3915",
-  "league_name": "3915",
-  "match": "Cambridge United at Peterborough United",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3915",
-  "league_name": "3915",
-  "match": "Barnsley at AFC Wimbledon",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3915",
-  "league_name": "3915",
-  "match": "Burton Albion at Bromley",
-  "final": "0:3",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3915",
-  "league_name": "3915",
-  "match": "Mansfield Town at Leicester City",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3915",
-  "league_name": "3915",
-  "match": "Oxford United at Luton Town",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-11-28",
-  "recorded_at": "2026-11-28T21:26:06.634772+00:00",
-  "backstop": true
- },
- {
   "league_id": "3915",
   "league_name": "3915",
   "match": "Reading at Sheffield Wednesday",
@@ -7983,6 +7573,416 @@
   "goal_after_70": false,
   "date": "2026-12-11",
   "recorded_at": "2026-12-11T08:00:21.525156+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "740",
+  "league_name": "LALIGA",
+  "match": "Sevilla at Elche",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "720",
+  "league_name": "720",
+  "match": "Schalke 04 at Hamburg SV",
+  "final": "1:3",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "730",
+  "league_name": "730",
+  "match": "Frosinone at Udinese",
+  "final": "2:3",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "8097",
+  "league_name": "8097",
+  "match": "Arsenal at Everton",
+  "final": "1:4",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "8097",
+  "league_name": "8097",
+  "match": "Charlton Athletic at Tottenham Hotspur",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "710",
+  "league_name": "710",
+  "match": "Toulouse at AJ Auxerre",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Wrexham at Bolton Wanderers",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "20955",
+  "league_name": "20955",
+  "match": "Marseille at Paris FC",
+  "final": "5:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3906",
+  "league_name": "3906",
+  "match": "Melbourne City FC at Perth Glory FC",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Fateh at Al Qadsiah",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Hilal at Al Kholood",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Ahli at Al Ittihad",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "715",
+  "league_name": "715",
+  "match": "Arouca at Académico de Viseu",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3946",
+  "league_name": "3946",
+  "match": "Amed SFK at Çorum FK",
+  "final": "0:4",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Dukla Prague at FC Sellier & Bellot Vla'im",
+  "final": "3:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Lausanne Sports II at Young Boys Bern II",
+  "final": "0:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3901",
+  "league_name": "Belgian Pro League",
+  "match": "Oud-Heverlee Leuven at Racing Genk",
+  "final": "0:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3921",
+  "league_name": "3921",
+  "match": "Albacete at Almería",
+  "final": "3:3",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3927",
+  "league_name": "2. Bundesliga",
+  "match": "1. FC Nürnberg at 1. FC Magdeburg",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3927",
+  "league_name": "3927",
+  "match": "Kaiserslautern at Arminia Bielefeld",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3926",
+  "league_name": "3926",
+  "match": "Clermont Foot at AS Nancy Lorraine",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3926",
+  "league_name": "3926",
+  "match": "Rodez Aveyron at Boulogne",
+  "final": "3:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3926",
+  "league_name": "3926",
+  "match": "Dijon FCO at Guingamp",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3926",
+  "league_name": "3926",
+  "match": "Annecy at Nantes",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3926",
+  "league_name": "3926",
+  "match": "Dunkerque at Stade Laval",
+  "final": "2:4",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3907",
+  "league_name": "3907",
+  "match": "TSV Hartberg at Austria Lustenau",
+  "final": "0:5",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3940",
+  "league_name": "3940",
+  "match": "Partick Thistle at Arbroath",
+  "final": "1:4",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "VVV-Venlo at Almere City",
+  "final": "6:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "FC Dordrecht at De Graafschap",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "Jong PSV at FC Emmen",
+  "final": "4:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "FC Volendam at Heracles Almelo",
+  "final": "4:0",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "MVV Maastricht at Jong Ajax",
+  "final": "4:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "NAC Breda at Jong AZ",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "RKC Waalwijk at Jong FC Utrecht",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "FC Den Bosch at Roda JC Kerkrade",
+  "final": "3:0",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "FC Eindhoven at TOP Oss",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3933",
+  "league_name": "3933",
+  "match": "Helmond Sport at Vitesse",
+  "final": "4:0",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "20115",
+  "league_name": "20115",
+  "match": "HERA United at Excelsior",
+  "final": "1:4",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "660",
+  "league_name": "660",
+  "match": "Deportivo Cuenca at Mushuc Runa",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "620",
+  "league_name": "620",
+  "match": "Blooming at Aurora",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "620",
+  "league_name": "620",
+  "match": "Guabirá at The Strongest",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-12",
+  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
   "backstop": true
  }
 ]
