@@ -13924,6 +13924,66 @@
     "first_goal_minute": 88,
     "first_goal_team": "Chesterfield",
     "recorded_at": "2026-12-12T16:00:20.458100+00:00"
+   },
+   {
+    "match": "River Plate at Rosario Central",
+    "league": "Argentine LPF",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-13T06:22:43.381274+00:00"
+   },
+   {
+    "match": "Leeds United at Liverpool",
+    "league": "700",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-13T06:22:43.381274+00:00"
+   },
+   {
+    "match": "RC Celta Fortuna at Las Palmas",
+    "league": "LALIGA 2",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 86,
+    "first_goal_team": "RC Celta Fortuna",
+    "recorded_at": "2026-12-13T06:22:43.381274+00:00"
+   },
+   {
+    "match": "Palermo at Cesena",
+    "league": "3931",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 77,
+    "first_goal_team": "Palermo",
+    "recorded_at": "2026-12-13T06:22:43.381274+00:00"
+   },
+   {
+    "match": "Troyes at Brest",
+    "league": "Ligue 1",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 100,
+    "first_goal_team": "Troyes",
+    "recorded_at": "2026-12-13T06:22:43.381274+00:00"
    }
   ],
   "generated_at": null
