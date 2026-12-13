@@ -13987,5 +13987,155 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-14": {
+  "date": "2026-12-14",
+  "rows": [
+   {
+    "match": "Lille at Lorient",
+    "league": "Ligue 1",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "2:0",
+    "goal_after_70": true,
+    "first_goal_minute": 84,
+    "first_goal_team": "Lorient",
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "ADO Den Haag at Willem II",
+    "league": "Eredivisie",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Lewes at AFC Wimbledon",
+    "league": "Women's FA Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 84,
+    "first_goal_team": "Lewes",
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Athletic Club at Granada",
+    "league": "Liga F",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:2",
+    "goal_after_70": true,
+    "first_goal_minute": 76,
+    "first_goal_team": "Athletic Club",
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Atlético Madrid at Real Sociedad",
+    "league": "Liga F",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Eibar at Tenerife",
+    "league": "Liga F",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Sporting Gijón at Eibar",
+    "league": "LALIGA 2",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Girona at Granada",
+    "league": "LALIGA 2",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "St. Pauli at VfL Osnabruck",
+    "league": "2. Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Arezzo at Virtus Entella",
+    "league": "Italian Serie B",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 80,
+    "first_goal_team": "Arezzo",
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "PEC Zwolle at FC Twente",
+    "league": "Dutch Vrouwen KNVB Beker",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 90,
+    "first_goal_team": "FC Twente",
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Sarpsborg FK at Bodo/Glimt",
+    "league": "Norwegian Eliteserien",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 76,
+    "first_goal_team": "Bodo/Glimt",
+    "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
