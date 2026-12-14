@@ -14134,6 +14134,18 @@
     "first_goal_minute": 76,
     "first_goal_team": "Bodo/Glimt",
     "recorded_at": "2026-12-13T22:07:46.371933+00:00"
+   },
+   {
+    "match": "Mohammedan SC at Real Kashmir",
+    "league": "Indian Football League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-14T09:59:42.947648+00:00"
    }
   ],
   "generated_at": null
