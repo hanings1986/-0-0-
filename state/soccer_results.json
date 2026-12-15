@@ -1,55 +1,5 @@
 [
  {
-  "league_id": "18505",
-  "league_name": "18505",
-  "match": "Rajasthan United FC at Shillong Lajong FC",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-11-29",
-  "recorded_at": "2026-11-29T19:08:56.156013+00:00",
-  "backstop": true
- },
- {
-  "league_id": "2391",
-  "league_name": "2391",
-  "match": "Orlando Pirates at Simba SC",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-11-29",
-  "recorded_at": "2026-11-29T19:08:56.156013+00:00",
-  "backstop": true
- },
- {
-  "league_id": "18000",
-  "league_name": "18000",
-  "match": "Singida Black Stars at AS Maniema Union",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-11-29",
-  "recorded_at": "2026-11-29T19:08:56.156013+00:00",
-  "backstop": true
- },
- {
-  "league_id": "18000",
-  "league_name": "18000",
-  "match": "CD Primeiro de Agosto at Al Ahly",
-  "final": "4:0",
-  "goal_after_70": true,
-  "date": "2026-11-29",
-  "recorded_at": "2026-11-29T19:08:56.156013+00:00",
-  "backstop": true
- },
- {
-  "league_id": "18000",
-  "league_name": "18000",
-  "match": "Associação Black Bulls at Club Sportif Sfaxien",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-11-29",
-  "recorded_at": "2026-11-29T19:08:56.156013+00:00",
-  "backstop": true
- },
- {
   "league_id": "3937",
   "league_name": "3937",
   "match": "Richards Bay FC at Marumo Gallants",
@@ -7993,6 +7943,56 @@
   "goal_after_70": true,
   "date": "2026-12-14",
   "recorded_at": "2026-12-14T09:59:42.947648+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3937",
+  "league_name": "South African Premiership",
+  "match": "Sekhukhune United FC at Mamelodi Sundowns",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-15",
+  "recorded_at": "2026-12-15T07:33:01.561666+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "700",
+  "league_name": "700",
+  "match": "Tottenham Hotspur at Hull City",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2026-12-15",
+  "recorded_at": "2026-12-15T07:33:01.561666+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3921",
+  "league_name": "3921",
+  "match": "FC Andorra at Eldense",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-15",
+  "recorded_at": "2026-12-15T07:33:01.561666+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3926",
+  "league_name": "Ligue 2",
+  "match": "Montpellier at Sochaux",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-15",
+  "recorded_at": "2026-12-15T07:33:01.561666+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "715",
+  "league_name": "715",
+  "match": "Braga at Benfica",
+  "final": "3:2",
+  "goal_after_70": true,
+  "date": "2026-12-15",
+  "recorded_at": "2026-12-15T07:33:01.561666+00:00",
   "backstop": true
  }
 ]

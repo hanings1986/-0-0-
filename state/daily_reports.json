@@ -14149,5 +14149,35 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-15": {
+  "date": "2026-12-15",
+  "rows": [
+   {
+    "match": "Sekhukhune United FC at Mamelodi Sundowns",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-15T07:33:01.561666+00:00"
+   },
+   {
+    "match": "Montpellier at Sochaux",
+    "league": "Ligue 2",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-15T07:33:01.561666+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
