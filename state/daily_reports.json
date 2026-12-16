@@ -14179,5 +14179,71 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-16": {
+  "date": "2026-12-16",
+  "rows": [
+   {
+    "match": "Málaga at CE Europa",
+    "league": "Copa del Rey",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 81,
+    "first_goal_team": "CE Europa",
+    "recorded_at": "2026-12-16T03:11:54.425607+00:00"
+   },
+   {
+    "match": "Oxford United at Doncaster Rovers",
+    "league": "EFL League One",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 70,
+    "first_goal_team": "Doncaster Rovers",
+    "recorded_at": "2026-12-16T03:11:54.425607+00:00"
+   },
+   {
+    "match": "Greenock Morton at Dunfermline Athletic",
+    "league": "SPFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 75,
+    "first_goal_team": "Dunfermline Athletic",
+    "recorded_at": "2026-12-16T03:11:54.425607+00:00"
+   },
+   {
+    "match": "Sekhukhune United FC at Mamelodi Sundowns",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-16T03:11:54.425607+00:00"
+   },
+   {
+    "match": "Milford FC at Stellenbosch",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-16T03:11:54.425607+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
