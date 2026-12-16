@@ -14264,5 +14264,95 @@
    "early_goal": 0,
    "goal_rate": 66.7
   }
+ },
+ "2026-12-17": {
+  "date": "2026-12-17",
+  "rows": [
+   {
+    "match": "Mafra at Vianense",
+    "league": "Taca de Portugal",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-16T22:21:44.679744+00:00"
+   },
+   {
+    "match": "Orlando Pirates at Richards Bay FC",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-16T22:21:44.679744+00:00"
+   },
+   {
+    "match": "Charlton Athletic at Leicester City",
+    "league": "WSL Players Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:3",
+    "goal_after_70": true,
+    "first_goal_minute": 74,
+    "first_goal_team": "Charlton Athletic",
+    "recorded_at": "2026-12-16T22:21:44.679744+00:00"
+   },
+   {
+    "match": "Bristol City at London City Lionesses",
+    "league": "WSL Players Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-16T22:21:44.679744+00:00"
+   },
+   {
+    "match": "Manchester United at Newcastle United",
+    "league": "WSL Players Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-16T22:21:44.679744+00:00"
+   },
+   {
+    "match": "Sporting San José at Alajuelense",
+    "league": "Liga FPD",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-16T22:21:44.679744+00:00"
+   },
+   {
+    "match": "Golden Arrows at Polokwane City FC",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 93,
+    "first_goal_team": "Golden Arrows",
+    "recorded_at": "2026-12-16T22:21:44.679744+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
