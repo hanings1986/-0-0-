@@ -14242,8 +14242,27 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-16T03:11:54.425607+00:00"
+   },
+   {
+    "match": "Kashiwa Reysol at Gamba Osaka",
+    "league": "Japanese J1 League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 73,
+    "first_goal_team": "Gamba Osaka",
+    "recorded_at": "2026-12-16T14:37:12.794191+00:00"
    }
   ],
-  "generated_at": null
+  "generated_at": "2026-12-16T14:37:15.902455+00:00",
+  "summary": {
+   "total": 6,
+   "goal_after_70": 4,
+   "clean_00": 2,
+   "early_goal": 0,
+   "goal_rate": 66.7
+  }
  }
 }
