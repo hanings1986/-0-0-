@@ -14353,6 +14353,13 @@
     "recorded_at": "2026-12-16T22:21:44.679744+00:00"
    }
   ],
-  "generated_at": null
+  "generated_at": "2026-12-17T15:44:36.697029+00:00",
+  "summary": {
+   "total": 7,
+   "goal_after_70": 2,
+   "clean_00": 5,
+   "early_goal": 0,
+   "goal_rate": 28.6
+  }
  }
 }

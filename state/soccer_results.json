@@ -1,15 +1,5 @@
 [
  {
-  "league_id": "18505",
-  "league_name": "18505",
-  "match": "Dempo Sports Club at Nagaland United SC",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-11-30",
-  "recorded_at": "2026-11-30T23:38:09.530283+00:00",
-  "backstop": true
- },
- {
   "league_id": "770",
   "league_name": "MLS",
   "match": "Portland Timbers at FC Dallas",
@@ -8000,5 +7990,15 @@
   "goal_after_70": true,
   "date": "2026-12-17",
   "recorded_at": "2026-12-17T08:57:08.056589+00:00"
+ },
+ {
+  "league_id": "8316",
+  "league_name": "8316",
+  "match": "Mohun Bagan Super Giant at Mumbai City FC",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-17",
+  "recorded_at": "2026-12-17T15:44:35.180230+00:00",
+  "backstop": true
  }
 ]
