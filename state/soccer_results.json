@@ -1,35 +1,5 @@
 [
  {
-  "league_id": "3960",
-  "league_name": "3960",
-  "match": "Hamarkameratene at Lillestrom",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-11-30",
-  "recorded_at": "2026-11-30T23:38:09.530283+00:00",
-  "backstop": true
- },
- {
-  "league_id": "660",
-  "league_name": "660",
-  "match": "Técnico Universitario at Mushuc Runa",
-  "final": "1:3",
-  "goal_after_70": true,
-  "date": "2026-11-30",
-  "recorded_at": "2026-11-30T23:38:09.530283+00:00",
-  "backstop": true
- },
- {
-  "league_id": "8316",
-  "league_name": "8316",
-  "match": "Punjab FC at NorthEast United FC",
-  "final": "3:0",
-  "goal_after_70": true,
-  "date": "2026-11-30",
-  "recorded_at": "2026-11-30T23:38:09.530283+00:00",
-  "backstop": true
- },
- {
   "league_id": "18505",
   "league_name": "18505",
   "match": "Gokulam Kerala FC at Sreenidi Deccan FC",
@@ -8000,6 +7970,36 @@
   "goal_after_70": true,
   "date": "2026-12-16",
   "recorded_at": "2026-12-16T22:21:44.679744+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "20922",
+  "league_name": "20922",
+  "match": "Atlético CP at Sporting CP",
+  "final": "7:1",
+  "goal_after_70": true,
+  "date": "2026-12-17",
+  "recorded_at": "2026-12-17T02:43:29.701918+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Atlante at Atlético de San Luis",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-17",
+  "recorded_at": "2026-12-17T02:43:29.701918+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "20525",
+  "league_name": "20525",
+  "match": "ABB at Mineros Potosí",
+  "final": "1:4",
+  "goal_after_70": true,
+  "date": "2026-12-17",
+  "recorded_at": "2026-12-17T02:43:29.701918+00:00",
   "backstop": true
  }
 ]
