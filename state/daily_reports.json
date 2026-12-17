@@ -14361,5 +14361,23 @@
    "early_goal": 0,
    "goal_rate": 28.6
   }
+ },
+ "2026-12-18": {
+  "date": "2026-12-18",
+  "rows": [
+   {
+    "match": "Abha at Al Hilal",
+    "league": "Saudi Pro League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "Al Hilal",
+    "recorded_at": "2026-12-17T20:02:56.933873+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
