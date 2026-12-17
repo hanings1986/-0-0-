@@ -14376,6 +14376,42 @@
     "first_goal_minute": 88,
     "first_goal_team": "Al Hilal",
     "recorded_at": "2026-12-17T20:02:56.933873+00:00"
+   },
+   {
+    "match": "Hajduk Split at FC Midtjylland",
+    "league": "UEFA Conference League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-17T23:36:21.905460+00:00"
+   },
+   {
+    "match": "AGF at Inter D'Escaldes",
+    "league": "UEFA Conference League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-17T23:36:21.905460+00:00"
+   },
+   {
+    "match": "Iberia 1999 at Jablonec",
+    "league": "UEFA Conference League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 81,
+    "first_goal_team": "Jablonec",
+    "recorded_at": "2026-12-17T23:36:21.905460+00:00"
    }
   ],
   "generated_at": null
