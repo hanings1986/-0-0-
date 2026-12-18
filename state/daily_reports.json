@@ -14422,5 +14422,59 @@
    "early_goal": 0,
    "goal_rate": 50.0
   }
+ },
+ "2026-12-19": {
+  "date": "2026-12-19",
+  "rows": [
+   {
+    "match": "Montpellier at Marseille",
+    "league": "Première Ligue",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 90,
+    "first_goal_team": "Montpellier",
+    "recorded_at": "2026-12-18T23:43:48.939431+00:00"
+   },
+   {
+    "match": "Fenerbahce at Kasimpasa",
+    "league": "Turkish Super Lig",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-18T23:43:48.939431+00:00"
+   },
+   {
+    "match": "Holstein Kiel at Energie Cottbus",
+    "league": "2. Bundesliga",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 86,
+    "first_goal_team": "Energie Cottbus",
+    "recorded_at": "2026-12-18T23:43:48.939431+00:00"
+   },
+   {
+    "match": "Stevenage at Cambridge United",
+    "league": "EFL League One",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 85,
+    "first_goal_team": "Cambridge United",
+    "recorded_at": "2026-12-18T23:43:48.939431+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
