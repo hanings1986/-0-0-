@@ -14521,8 +14521,51 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-19T08:42:24.965259+00:00"
+   },
+   {
+    "match": "Machida Zelvia at Gamba Osaka",
+    "league": "Japanese J1 League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 87,
+    "first_goal_team": "Gamba Osaka",
+    "recorded_at": "2026-12-19T14:44:54.598250+00:00"
+   },
+   {
+    "match": "London City Lionesses at Aston Villa",
+    "league": "Women's Super League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 72,
+    "first_goal_team": "London City Lionesses",
+    "recorded_at": "2026-12-19T14:44:49.388217+00:00"
+   },
+   {
+    "match": "Melbourne Victory at Melbourne City FC",
+    "league": "A-League Men",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T14:44:49.388217+00:00"
    }
   ],
-  "generated_at": null
+  "generated_at": "2026-12-19T14:44:55.341985+00:00",
+  "summary": {
+   "total": 11,
+   "goal_after_70": 6,
+   "clean_00": 5,
+   "early_goal": 0,
+   "goal_rate": 54.5
+  }
  }
 }
