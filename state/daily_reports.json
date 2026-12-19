@@ -14567,5 +14567,119 @@
    "early_goal": 0,
    "goal_rate": 54.5
   }
+ },
+ "2026-12-20": {
+  "date": "2026-12-20",
+  "rows": [
+   {
+    "match": "Sudtirol at Vicenza",
+    "league": "Italian Serie B",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 82,
+    "first_goal_team": "Sudtirol",
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "Kaizer Chiefs at Marumo Gallants",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "Fulham at Leeds United",
+    "league": "Premier League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "3:0",
+    "goal_after_70": true,
+    "first_goal_minute": 78,
+    "first_goal_team": "Leeds United",
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "Brest at Chateaubriant",
+    "league": "Coupe de France",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 91,
+    "first_goal_team": "Brest",
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "Toulouse at Le Havre AC",
+    "league": "Première Ligue",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "Burton Albion at Blackpool",
+    "league": "EFL League One",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 73,
+    "first_goal_team": "Burton Albion",
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "Milton Keynes Dons at Stockport County",
+    "league": "EFL League One",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "2:0",
+    "goal_after_70": true,
+    "first_goal_minute": 83,
+    "first_goal_team": "Stockport County",
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "Cheltenham Town at Gillingham",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 85,
+    "first_goal_team": "Gillingham",
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "Oldham Athletic at Newport County",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
