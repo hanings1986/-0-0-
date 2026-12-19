@@ -14678,6 +14678,102 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-19T18:55:52.386195+00:00"
+   },
+   {
+    "match": "AJ Auxerre at Union Cosnoise",
+    "league": "Coupe de France",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T21:58:18.833572+00:00"
+   },
+   {
+    "match": "Heerenveen at FC Utrecht",
+    "league": "Eredivisie",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T21:58:18.833572+00:00"
+   },
+   {
+    "match": "Gil Vicente at Alverca",
+    "league": "Liga Portugal",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 92,
+    "first_goal_team": "Gil Vicente",
+    "recorded_at": "2026-12-19T21:58:18.833572+00:00"
+   },
+   {
+    "match": "Gateshead at Worthing",
+    "league": "National League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 85,
+    "first_goal_team": "Worthing",
+    "recorded_at": "2026-12-19T21:58:18.833572+00:00"
+   },
+   {
+    "match": "Machida Zelvia at Gamba Osaka",
+    "league": "750",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 87,
+    "first_goal_team": "Gamba Osaka",
+    "recorded_at": "2026-12-19T21:58:18.833572+00:00"
+   },
+   {
+    "match": "Alajuelense at Sporting San José",
+    "league": "Liga FPD",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T21:58:18.833572+00:00"
+   },
+   {
+    "match": "Mohammedan SC at Nagaland United SC",
+    "league": "Indian Football League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T21:58:18.833572+00:00"
+   },
+   {
+    "match": "Azam FC at AS FAR",
+    "league": "CAF Confederation Cup",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 92,
+    "first_goal_team": "AS FAR",
+    "recorded_at": "2026-12-19T21:58:18.833572+00:00"
    }
   ],
   "generated_at": null
