@@ -14473,6 +14473,54 @@
     "first_goal_minute": 85,
     "first_goal_team": "Cambridge United",
     "recorded_at": "2026-12-18T23:43:48.939431+00:00"
+   },
+   {
+    "match": "FC Tokyo at Mito Hollyhock",
+    "league": "Japanese J1 League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T08:42:24.965259+00:00"
+   },
+   {
+    "match": "Shimizu S-Pulse at Avispa Fukuoka",
+    "league": "Japanese J1 League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 73,
+    "first_goal_team": "Avispa Fukuoka",
+    "recorded_at": "2026-12-19T08:42:24.965259+00:00"
+   },
+   {
+    "match": "Alajuelense at Sporting San José",
+    "league": "Liga FPD",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T08:42:24.965259+00:00"
+   },
+   {
+    "match": "Mohammedan SC at Nagaland United SC",
+    "league": "Indian Football League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-19T08:42:24.965259+00:00"
    }
   ],
   "generated_at": null
