@@ -1,35 +1,5 @@
 [
  {
-  "league_id": "650",
-  "league_name": "650",
-  "match": "Millonarios at Atlético Bucaramanga",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-06",
-  "recorded_at": "2026-12-06T03:46:53.165354+00:00",
-  "backstop": true
- },
- {
-  "league_id": "650",
-  "league_name": "650",
-  "match": "América de Cali at Deportivo Cali",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-12-06",
-  "recorded_at": "2026-12-06T03:46:53.165354+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3934",
-  "league_name": "3934",
-  "match": "Nacional Asunción at 2 de Mayo",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-12-06",
-  "recorded_at": "2026-12-06T03:46:53.165354+00:00",
-  "backstop": true
- },
- {
   "league_id": "3934",
   "league_name": "3934",
   "match": "Libertad at Sportivo Ameliano",
@@ -7989,5 +7959,35 @@
   "goal_after_70": true,
   "date": "2026-12-20",
   "recorded_at": "2026-12-20T05:44:49.895516+00:00"
+ },
+ {
+  "league_id": "3906",
+  "league_name": "3906",
+  "match": "Newcastle Jets at Adelaide United FC",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-20",
+  "recorded_at": "2026-12-20T11:14:52.263247+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18992",
+  "league_name": "18992",
+  "match": "Central Coast Mariners at Sydney FC ",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-20",
+  "recorded_at": "2026-12-20T11:14:52.263247+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3937",
+  "league_name": "3937",
+  "match": "Kruger United at AmaZulu",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-20",
+  "recorded_at": "2026-12-20T11:14:52.263247+00:00",
+  "backstop": true
  }
 ]
