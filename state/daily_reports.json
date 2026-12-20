@@ -14801,5 +14801,59 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-21": {
+  "date": "2026-12-21",
+  "rows": [
+   {
+    "match": "Fleetwood Town at Colchester United",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 82,
+    "first_goal_team": "Fleetwood Town",
+    "recorded_at": "2026-12-20T16:14:26.006054+00:00"
+   },
+   {
+    "match": "Kerala Blasters FC at Odisha FC",
+    "league": "Indian Super League",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-20T16:14:26.006054+00:00"
+   },
+   {
+    "match": "Dempo Sports Club at Sreenidi Deccan FC",
+    "league": "Indian Football League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "2:0",
+    "goal_after_70": true,
+    "first_goal_minute": 75,
+    "first_goal_team": "Sreenidi Deccan FC",
+    "recorded_at": "2026-12-20T16:14:26.006054+00:00"
+   },
+   {
+    "match": "Mamelodi Sundowns at Stellenbosch",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-20T16:14:26.006054+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
