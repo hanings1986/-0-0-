@@ -14852,6 +14852,90 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-20T16:14:26.006054+00:00"
+   },
+   {
+    "match": "Levante at Getafe",
+    "league": "LALIGA",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 91,
+    "first_goal_team": "Getafe",
+    "recorded_at": "2026-12-20T20:11:25.458484+00:00"
+   },
+   {
+    "match": "Bourg-Peronnas at US Marseille Endoume",
+    "league": "Coupe de France",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 90,
+    "first_goal_team": "US Marseille Endoume",
+    "recorded_at": "2026-12-20T20:11:25.458484+00:00"
+   },
+   {
+    "match": "Ajax Amsterdam at Go Ahead Eagles",
+    "league": "Eredivisie",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-20T20:11:25.458484+00:00"
+   },
+   {
+    "match": "Real Oviedo at Tenerife",
+    "league": "LALIGA 2",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-20T20:11:25.458484+00:00"
+   },
+   {
+    "match": "Kalamata at OFI Crete",
+    "league": "Greek Super League",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 81,
+    "first_goal_team": "OFI Crete",
+    "recorded_at": "2026-12-20T20:11:25.458484+00:00"
+   },
+   {
+    "match": "AEK Athens at Aris",
+    "league": "Greek Super League",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-20T20:11:25.458484+00:00"
+   },
+   {
+    "match": "FC Nouadhibou at Wiliete SC",
+    "league": "CAF Champions League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 93,
+    "first_goal_team": "Wiliete SC",
+    "recorded_at": "2026-12-20T20:11:25.458484+00:00"
    }
   ],
   "generated_at": null
