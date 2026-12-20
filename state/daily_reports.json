@@ -14786,6 +14786,18 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-20T00:47:22.721518+00:00"
+   },
+   {
+    "match": "Internacional Santa Tecla at CD FAS",
+    "league": "Salvadoran Primera",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-20T05:44:46.554076+00:00"
    }
   ],
   "generated_at": null

@@ -1,35 +1,5 @@
 [
  {
-  "league_id": "640",
-  "league_name": "640",
-  "match": "Ñublense at Huachipato",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-06",
-  "recorded_at": "2026-12-06T03:46:53.165354+00:00",
-  "backstop": true
- },
- {
-  "league_id": "640",
-  "league_name": "Chilean Primera",
-  "match": "Audax Italiano at La Serena",
-  "final": "0:0",
-  "goal_after_70": false,
-  "date": "2026-12-06",
-  "recorded_at": "2026-12-06T03:46:53.165354+00:00",
-  "backstop": true
- },
- {
-  "league_id": "640",
-  "league_name": "640",
-  "match": "Everton CD at Palestino",
-  "final": "0:3",
-  "goal_after_70": true,
-  "date": "2026-12-06",
-  "recorded_at": "2026-12-06T03:46:53.165354+00:00",
-  "backstop": true
- },
- {
   "league_id": "650",
   "league_name": "650",
   "match": "Millonarios at Atlético Bucaramanga",
@@ -7990,5 +7960,34 @@
   "date": "2026-12-20",
   "recorded_at": "2026-12-20T00:47:22.721518+00:00",
   "backstop": true
+ },
+ {
+  "league_id": "3929",
+  "league_name": "3929",
+  "match": "Club Deportivo Marathón at Club Deportivo Olimpia",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-20",
+  "recorded_at": "2026-12-20T05:44:46.554076+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3943",
+  "league_name": "Salvadoran Primera",
+  "match": "Internacional Santa Tecla at CD FAS",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-20",
+  "recorded_at": "2026-12-20T05:44:46.554076+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "8313",
+  "league_name": "8313",
+  "match": "América de Cali at Once Caldas",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-20",
+  "recorded_at": "2026-12-20T05:44:49.895516+00:00"
  }
 ]
