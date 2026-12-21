@@ -1,15 +1,5 @@
 [
  {
-  "league_id": "18000",
-  "league_name": "18000",
-  "match": "Club Sportif Sfaxien at Réal Bamako",
-  "final": "1:4",
-  "goal_after_70": true,
-  "date": "2026-12-06",
-  "recorded_at": "2026-12-06T20:58:28.830107+00:00",
-  "backstop": true
- },
- {
   "league_id": "3937",
   "league_name": "3937",
   "match": "Richards Bay FC at TS Galaxy FC",
@@ -7987,6 +7977,16 @@
   "goal_after_70": true,
   "date": "2026-12-20",
   "recorded_at": "2026-12-20T23:42:16.951890+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3928",
+  "league_name": "3928",
+  "match": "Xelajú MC at Municipal",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-21T02:44:50.517661+00:00",
   "backstop": true
  }
 ]
