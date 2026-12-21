@@ -1,75 +1,5 @@
 [
  {
-  "league_id": "3937",
-  "league_name": "3937",
-  "match": "Richards Bay FC at TS Galaxy FC",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-06",
-  "recorded_at": "2026-12-06T20:58:28.830107+00:00",
-  "backstop": true
- },
- {
-  "league_id": "740",
-  "league_name": "740",
-  "match": "Real Betis at Atlético Madrid",
-  "final": "5:6",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "770",
-  "league_name": "770",
-  "match": "St. Louis CITY SC at FC Dallas",
-  "final": "0:2",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "770",
-  "league_name": "770",
-  "match": "San Jose Earthquakes at Vancouver Whitecaps",
-  "final": "4:2",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "730",
-  "league_name": "Serie A",
-  "match": "Parma at AC Milan",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "710",
-  "league_name": "Ligue 1",
-  "match": "Nice at Marseille",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "715",
-  "league_name": "715",
-  "match": "Académico de Viseu at FC Famalicao",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
   "league_id": "3921",
   "league_name": "3921",
   "match": "Real Valladolid at Girona",
@@ -7988,5 +7918,74 @@
   "date": "2026-12-21",
   "recorded_at": "2026-12-21T02:44:50.517661+00:00",
   "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Hilal at Al Riyadh",
+  "final": "0:4",
+  "goal_after_70": true,
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-21T19:33:47.317088+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Shabab at Al Ittihad",
+  "final": "4:4",
+  "goal_after_70": true,
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-21T19:33:47.317088+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3946",
+  "league_name": "Turkish Super Lig",
+  "match": "Kocaelispor at Trabzonspor",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-21T19:33:47.317088+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19989",
+  "league_name": "19989",
+  "match": "Kongsvinger at Hamarkameratene",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-21T19:33:47.317088+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "8316",
+  "league_name": "8316",
+  "match": "Inter Kashi at Mumbai City FC",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-21T19:33:47.317088+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18505",
+  "league_name": "18505",
+  "match": "Chanmari FC at Bengaluru United FC",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-21T19:33:47.317088+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3906",
+  "league_name": "3906",
+  "match": "Central Coast Mariners FC at Macarthur FC",
+  "final": "2:3",
+  "goal_after_70": true,
+  "date": "2026-12-21",
+  "recorded_at": "2026-12-21T19:33:49.881974+00:00"
  }
 ]
