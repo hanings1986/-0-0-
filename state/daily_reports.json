@@ -14996,6 +14996,18 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-22T16:14:39.436014+00:00"
+   },
+   {
+    "match": "Polokwane City FC at Orlando Pirates",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-22T21:34:42.741470+00:00"
    }
   ],
   "generated_at": null

@@ -1,65 +1,5 @@
 [
  {
-  "league_id": "640",
-  "league_name": "640",
-  "match": "Unión La Calera at Universidad de Chile",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "680",
-  "league_name": "680",
-  "match": "Liverpool at Peñarol",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "650",
-  "league_name": "650",
-  "match": "Atlético Nacional at Independiente Medellín",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "650",
-  "league_name": "650",
-  "match": "Independiente Santa Fe at Once Caldas",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "660",
-  "league_name": "660",
-  "match": "Orense at Técnico Universitario",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "660",
-  "league_name": "660",
-  "match": "Macará at Barcelona SC",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
   "league_id": "620",
   "league_name": "620",
   "match": "GV San José at Always Ready",
@@ -7986,6 +7926,66 @@
   "goal_after_70": true,
   "date": "2026-12-22",
   "recorded_at": "2026-12-22T16:14:39.436014+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "715",
+  "league_name": "715",
+  "match": "Académico de Viseu at Braga",
+  "final": "3:2",
+  "goal_after_70": true,
+  "date": "2026-12-22",
+  "recorded_at": "2026-12-22T21:34:42.741470+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "FC Juárez at Tigres UANL",
+  "final": "3:2",
+  "goal_after_70": true,
+  "date": "2026-12-22",
+  "recorded_at": "2026-12-22T21:34:42.741470+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18481",
+  "league_name": "18481",
+  "match": "Leicester City at Barnet",
+  "final": "1:5",
+  "goal_after_70": true,
+  "date": "2026-12-22",
+  "recorded_at": "2026-12-22T21:34:42.741470+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18481",
+  "league_name": "18481",
+  "match": "Crystal Palace U21 at Luton Town",
+  "final": "5:1",
+  "goal_after_70": true,
+  "date": "2026-12-22",
+  "recorded_at": "2026-12-22T21:34:42.741470+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18481",
+  "league_name": "18481",
+  "match": "Blackpool at Notts County",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-22",
+  "recorded_at": "2026-12-22T21:34:42.741470+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18481",
+  "league_name": "18481",
+  "match": "Arsenal U21 at Wycombe Wanderers",
+  "final": "3:1",
+  "goal_after_70": true,
+  "date": "2026-12-22",
+  "recorded_at": "2026-12-22T21:34:42.741470+00:00",
   "backstop": true
  }
 ]
