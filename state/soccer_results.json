@@ -1,26 +1,6 @@
 [
  {
   "league_id": "640",
-  "league_name": "Chilean Primera",
-  "match": "Colo Colo at Cobresal",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "640",
-  "league_name": "640",
-  "match": "Coquimbo Unido at O'Higgins",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "640",
   "league_name": "640",
   "match": "Unión La Calera at Universidad de Chile",
   "final": "0:1",
@@ -7986,6 +7966,26 @@
   "goal_after_70": false,
   "date": "2026-12-22",
   "recorded_at": "2026-12-22T08:41:42.864980+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "8316",
+  "league_name": "Indian Super League",
+  "match": "Punjab FC at Bengaluru FC",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-22",
+  "recorded_at": "2026-12-22T16:14:39.436014+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "8316",
+  "league_name": "8316",
+  "match": "Mohun Bagan Super Giant at FC GOA",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-22",
+  "recorded_at": "2026-12-22T16:14:39.436014+00:00",
   "backstop": true
  }
 ]
