@@ -15008,8 +15008,51 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-22T21:34:42.741470+00:00"
+   },
+   {
+    "match": "ABC at Retró",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-23T15:40:55.474589+00:00"
+   },
+   {
+    "match": "Monsoon at Caxias do Sul",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-23T15:40:55.474589+00:00"
+   },
+   {
+    "match": "Chippa United at Durban City",
+    "league": "South African Premiership",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-23T15:40:55.474589+00:00"
    }
   ],
-  "generated_at": null
+  "generated_at": "2026-12-23T15:41:02.185094+00:00",
+  "summary": {
+   "total": 5,
+   "goal_after_70": 0,
+   "clean_00": 5,
+   "early_goal": 0,
+   "goal_rate": 0.0
+  }
  }
 }
