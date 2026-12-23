@@ -1,35 +1,5 @@
 [
  {
-  "league_id": "620",
-  "league_name": "620",
-  "match": "GV San José at Always Ready",
-  "final": "5:0",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "620",
-  "league_name": "620",
-  "match": "Aurora at Bolívar",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "620",
-  "league_name": "620",
-  "match": "ABB at Guabirá",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
   "league_id": "22947",
   "league_name": "22947",
   "match": "Cartaginés at Alajuelense",
@@ -7986,6 +7956,36 @@
   "goal_after_70": true,
   "date": "2026-12-22",
   "recorded_at": "2026-12-22T21:34:42.741470+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "8103",
+  "league_name": "8103",
+  "match": "Lazio at Internazionale",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-23",
+  "recorded_at": "2026-12-23T01:45:20.964027+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "715",
+  "league_name": "715",
+  "match": "Estoril at Sporting CP",
+  "final": "3:1",
+  "goal_after_70": true,
+  "date": "2026-12-23",
+  "recorded_at": "2026-12-23T01:45:20.964027+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "3915",
+  "match": "Leyton Orient at Mansfield Town",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-23",
+  "recorded_at": "2026-12-23T01:45:20.964027+00:00",
   "backstop": true
  }
 ]
