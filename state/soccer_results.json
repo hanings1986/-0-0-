@@ -1,15 +1,5 @@
 [
  {
-  "league_id": "22947",
-  "league_name": "22947",
-  "match": "Cartaginés at Alajuelense",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-12-07",
-  "recorded_at": "2026-12-07T02:26:37.320313+00:00",
-  "backstop": true
- },
- {
   "league_id": "3929",
   "league_name": "3929",
   "match": "CD Estrella Roja at Real España",
@@ -7986,6 +7976,16 @@
   "goal_after_70": true,
   "date": "2026-12-23",
   "recorded_at": "2026-12-23T01:45:20.964027+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "23541",
+  "league_name": "23541",
+  "match": "Monterrey at América",
+  "final": "3:3",
+  "goal_after_70": true,
+  "date": "2026-12-23",
+  "recorded_at": "2026-12-23T07:55:58.576555+00:00",
   "backstop": true
  }
 ]
