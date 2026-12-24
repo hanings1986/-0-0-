@@ -15054,5 +15054,35 @@
    "early_goal": 0,
    "goal_rate": 0.0
   }
+ },
+ "2026-12-24": {
+  "date": "2026-12-24",
+  "rows": [
+   {
+    "match": "Inverness Caledonian Thistle at Arbroath",
+    "league": "SPFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 84,
+    "first_goal_team": "Inverness Caledonian Thistle",
+    "recorded_at": "2026-12-24T01:19:05.978779+00:00"
+   },
+   {
+    "match": "Greenock Morton at Ayr United",
+    "league": "SPFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 83,
+    "first_goal_team": "Ayr United",
+    "recorded_at": "2026-12-24T01:19:05.978779+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }

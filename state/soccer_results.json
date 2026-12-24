@@ -1,56 +1,5 @@
 [
  {
-  "league_id": "21231",
-  "league_name": "21231",
-  "match": "Al Kholood at Abha",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-08",
-  "recorded_at": "2026-12-08T01:50:41.838206+00:00",
-  "backstop": true,
-  "expired": true
- },
- {
-  "league_id": "715",
-  "league_name": "715",
-  "match": "Moreirense at Alverca",
-  "final": "4:2",
-  "goal_after_70": true,
-  "date": "2026-12-08",
-  "recorded_at": "2026-12-08T01:50:41.838206+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3946",
-  "league_name": "3946",
-  "match": "Goztepe at Kasimpasa",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-08",
-  "recorded_at": "2026-12-08T01:50:41.838206+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3902",
-  "league_name": "3902",
-  "match": "Tractor at Pakhtakor",
-  "final": "3:2",
-  "goal_after_70": true,
-  "date": "2026-12-08",
-  "recorded_at": "2026-12-08T01:50:41.838206+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3902",
-  "league_name": "3902",
-  "match": "Al-Shamal at Al Qadsiah",
-  "final": "3:2",
-  "goal_after_70": true,
-  "date": "2026-12-08",
-  "recorded_at": "2026-12-08T01:50:41.838206+00:00",
-  "backstop": true
- },
- {
   "league_id": "3902",
   "league_name": "3902",
   "match": "Al Ittihad at Al Wasl",
@@ -7986,6 +7935,56 @@
   "goal_after_70": true,
   "date": "2026-12-23",
   "recorded_at": "2026-12-23T20:56:35.919356+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Cruz Azul Hidalgo at Santos",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-24",
+  "recorded_at": "2026-12-24T01:19:05.978779+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Club Jaiba Brava at Atlético de San Luis",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-24",
+  "recorded_at": "2026-12-24T01:19:05.978779+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Necaxa at Puebla",
+  "final": "4:5",
+  "goal_after_70": true,
+  "date": "2026-12-24",
+  "recorded_at": "2026-12-24T01:19:05.978779+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3940",
+  "league_name": "SPFL Championship",
+  "match": "Inverness Caledonian Thistle at Arbroath",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-24",
+  "recorded_at": "2026-12-24T01:19:05.978779+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3940",
+  "league_name": "SPFL Championship",
+  "match": "Greenock Morton at Ayr United",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-24",
+  "recorded_at": "2026-12-24T01:19:05.978779+00:00",
   "backstop": true
  }
 ]
