@@ -15083,6 +15083,13 @@
     "recorded_at": "2026-12-24T01:19:05.978779+00:00"
    }
   ],
-  "generated_at": null
+  "generated_at": "2026-12-24T15:06:58.492180+00:00",
+  "summary": {
+   "total": 2,
+   "goal_after_70": 2,
+   "clean_00": 0,
+   "early_goal": 0,
+   "goal_rate": 100.0
+  }
  }
 }
