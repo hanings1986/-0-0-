@@ -15091,5 +15091,119 @@
    "early_goal": 0,
    "goal_rate": 100.0
   }
+ },
+ "2026-12-27": {
+  "date": "2026-12-27",
+  "rows": [
+   {
+    "match": "Brentford at Ipswich Town",
+    "league": "Premier League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "West Bromwich Albion at Lincoln City",
+    "league": "EFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "Derby County at Preston North End",
+    "league": "EFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 73,
+    "first_goal_team": "Derby County",
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "Bristol City at Queens Park Rangers",
+    "league": "EFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 86,
+    "first_goal_team": "Queens Park Rangers",
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "Motherwell at Celtic",
+    "league": "SPFL Premiership",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 85,
+    "first_goal_team": "Motherwell",
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "Sheffield Wednesday at Burton Albion",
+    "league": "EFL League One",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 70,
+    "first_goal_team": "Burton Albion",
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "AFC Fylde at Barrow",
+    "league": "National League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "Altrincham at Scunthorpe United",
+    "league": "National League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:3",
+    "goal_after_70": true,
+    "first_goal_minute": 82,
+    "first_goal_team": "Altrincham",
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "Raith Rovers at Dunfermline Athletic",
+    "league": "SPFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 73,
+    "first_goal_team": "Dunfermline Athletic",
+    "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
