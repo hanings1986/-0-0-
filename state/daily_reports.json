@@ -15202,6 +15202,30 @@
     "first_goal_minute": 73,
     "first_goal_team": "Dunfermline Athletic",
     "recorded_at": "2026-12-26T18:29:17.722012+00:00"
+   },
+   {
+    "match": "KVC Westerlo at Oud-Heverlee Leuven",
+    "league": "Belgian Pro League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-26T22:21:19.826710+00:00"
+   },
+   {
+    "match": "Union St.-Gilloise at Standard Liege",
+    "league": "Belgian Pro League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:3",
+    "goal_after_70": true,
+    "first_goal_minute": 79,
+    "first_goal_team": "Union St.-Gilloise",
+    "recorded_at": "2026-12-26T22:21:19.826710+00:00"
    }
   ],
   "generated_at": null
