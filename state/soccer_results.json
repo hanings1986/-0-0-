@@ -1,25 +1,5 @@
 [
  {
-  "league_id": "3917",
-  "league_name": "3917",
-  "match": "Boston United at Southend United",
-  "final": "3:2",
-  "goal_after_70": true,
-  "date": "2026-12-09",
-  "recorded_at": "2026-12-09T00:03:52.032029+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3933",
-  "league_name": "3933",
-  "match": "RKC Waalwijk at VVV-Venlo",
-  "final": "0:3",
-  "goal_after_70": true,
-  "date": "2026-12-09",
-  "recorded_at": "2026-12-09T00:03:52.032029+00:00",
-  "backstop": true
- },
- {
   "league_id": "18505",
   "league_name": "18505",
   "match": "Real Kashmir at Gokulam Kerala FC",
@@ -7984,6 +7964,26 @@
   "goal_after_70": true,
   "date": "2026-12-26",
   "recorded_at": "2026-12-26T22:21:19.826710+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18992",
+  "league_name": "18992",
+  "match": "Sydney FC  at Melbourne City",
+  "final": "5:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T07:58:06.662372+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "4005",
+  "league_name": "4005",
+  "match": "Alajuelense at Cartaginés",
+  "final": "3:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T07:58:06.662372+00:00",
   "backstop": true
  }
 ]
