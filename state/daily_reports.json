@@ -15260,5 +15260,35 @@
    "early_goal": 0,
    "goal_rate": 61.5
   }
+ },
+ "2026-12-28": {
+  "date": "2026-12-28",
+  "rows": [
+   {
+    "match": "Empoli at Catanzaro",
+    "league": "Italian Serie B",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-27T19:53:33.088138+00:00"
+   },
+   {
+    "match": "Lommel SK at Racing Genk",
+    "league": "Belgian Pro League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 74,
+    "first_goal_team": "Lommel SK",
+    "recorded_at": "2026-12-27T19:53:33.088138+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }

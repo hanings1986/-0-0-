@@ -1,135 +1,5 @@
 [
  {
-  "league_id": "775",
-  "league_name": "775",
-  "match": "Real Madrid at Arsenal",
-  "final": "2:4",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "775",
-  "league_name": "775",
-  "match": "Internazionale at Borussia Dortmund",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "775",
-  "league_name": "775",
-  "match": "Fenerbahce at LASK Linz",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "775",
-  "league_name": "775",
-  "match": "Bodo/Glimt at Lens",
-  "final": "4:0",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "775",
-  "league_name": "775",
-  "match": "FC Porto at Liverpool",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "775",
-  "league_name": "775",
-  "match": "Atlético Madrid at PSV Eindhoven",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "775",
-  "league_name": "775",
-  "match": "Lille at VfB Stuttgart",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "740",
-  "league_name": "740",
-  "match": "Athletic Club at Rayo Vallecano",
-  "final": "0:5",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3922",
-  "league_name": "3922",
-  "match": "Panama at Peru",
-  "final": "4:0",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3914",
-  "league_name": "3914",
-  "match": "Bristol City at Derby County",
-  "final": "3:0",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3914",
-  "league_name": "3914",
-  "match": "Stoke City at Lincoln City",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3914",
-  "league_name": "EFL Championship",
-  "match": "Portsmouth at Preston North End",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3914",
-  "league_name": "3914",
-  "match": "Burnley at Southampton",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
   "league_id": "20956",
   "league_name": "20956",
   "match": "Real Sociedad at Deportivo",
@@ -7984,6 +7854,136 @@
   "goal_after_70": true,
   "date": "2026-12-27",
   "recorded_at": "2026-12-27T15:15:35.186908+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "700",
+  "league_name": "700",
+  "match": "Chelsea at Coventry City",
+  "final": "1:3",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "700",
+  "league_name": "700",
+  "match": "Nottingham Forest at Manchester United",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "715",
+  "league_name": "715",
+  "match": "Estrela at Santa Clara",
+  "final": "4:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3902",
+  "league_name": "3902",
+  "match": "Al Wasl at Al Nassr",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3901",
+  "league_name": "Belgian Pro League",
+  "match": "Lommel SK at Racing Genk",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3901",
+  "league_name": "3901",
+  "match": "Antwerp at KAA Gent",
+  "final": "3:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3931",
+  "league_name": "3931",
+  "match": "Vicenza at Arezzo",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3931",
+  "league_name": "Italian Serie B",
+  "match": "Empoli at Catanzaro",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3931",
+  "league_name": "3931",
+  "match": "Ascoli at Cremonese",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3931",
+  "league_name": "3931",
+  "match": "Padova at Mantova",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3931",
+  "league_name": "3931",
+  "match": "Carrarese at Sudtirol",
+  "final": "0:3",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3931",
+  "league_name": "3931",
+  "match": "Benevento at Virtus Entella",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3931",
+  "league_name": "3931",
+  "match": "Pisa at Cesena",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T19:53:33.088138+00:00",
   "backstop": true
  }
 ]
