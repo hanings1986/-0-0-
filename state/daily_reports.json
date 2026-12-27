@@ -15287,6 +15287,18 @@
     "first_goal_minute": 74,
     "first_goal_team": "Lommel SK",
     "recorded_at": "2026-12-27T19:53:33.088138+00:00"
+   },
+   {
+    "match": "Arsenal at Crystal Palace",
+    "league": "Premier League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 71,
+    "first_goal_team": "Arsenal",
+    "recorded_at": "2026-12-27T23:38:56.984201+00:00"
    }
   ],
   "generated_at": null
