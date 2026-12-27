@@ -15226,8 +15226,39 @@
     "first_goal_minute": 79,
     "first_goal_team": "Union St.-Gilloise",
     "recorded_at": "2026-12-26T22:21:19.826710+00:00"
+   },
+   {
+    "match": "Qatar at Saudi Arabia",
+    "league": "Men's International Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-27T15:15:35.186908+00:00"
+   },
+   {
+    "match": "Central Coast Mariners at Adelaide United ",
+    "league": "A-League Women",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "2:1",
+    "goal_after_70": true,
+    "first_goal_minute": 71,
+    "first_goal_team": "Central Coast Mariners",
+    "recorded_at": "2026-12-27T15:15:35.186908+00:00"
    }
   ],
-  "generated_at": null
+  "generated_at": "2026-12-27T15:15:40.675333+00:00",
+  "summary": {
+   "total": 13,
+   "goal_after_70": 8,
+   "clean_00": 5,
+   "early_goal": 0,
+   "goal_rate": 61.5
+  }
  }
 }

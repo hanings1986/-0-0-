@@ -1,75 +1,5 @@
 [
  {
-  "league_id": "18505",
-  "league_name": "18505",
-  "match": "Real Kashmir at Gokulam Kerala FC",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-08",
-  "recorded_at": "2026-12-09T00:03:52.032029+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3937",
-  "league_name": "3937",
-  "match": "Durban City at Siwelele",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-09",
-  "recorded_at": "2026-12-09T00:03:52.032029+00:00",
-  "backstop": true
- },
- {
-  "league_id": "20956",
-  "league_name": "20956",
-  "match": "Alavés at Athletic Club",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-12-08",
-  "recorded_at": "2026-12-09T00:04:02.642273+00:00"
- },
- {
-  "league_id": "18505",
-  "league_name": "Indian Football League",
-  "match": "Samaleswari SC at Mohammedan SC",
-  "final": "0:0",
-  "goal_after_70": false,
-  "date": "2026-12-09",
-  "recorded_at": "2026-12-09T11:12:53.985875+00:00",
-  "backstop": true
- },
- {
-  "league_id": "670",
-  "league_name": "670",
-  "match": "Alianza Lima at Universitario",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-09",
-  "recorded_at": "2026-12-09T11:12:53.985875+00:00",
-  "backstop": true,
-  "expired": true
- },
- {
-  "league_id": "775",
-  "league_name": "UEFA Champions League",
-  "match": "Como at Real Betis",
-  "final": "0:0",
-  "goal_after_70": false,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
-  "league_id": "775",
-  "league_name": "775",
-  "match": "Shakhtar Donetsk at Slovan Bratislava",
-  "final": "0:3",
-  "goal_after_70": true,
-  "date": "2026-12-10",
-  "recorded_at": "2026-12-10T01:35:04.360757+00:00",
-  "backstop": true
- },
- {
   "league_id": "775",
   "league_name": "775",
   "match": "Real Madrid at Arsenal",
@@ -7984,6 +7914,76 @@
   "goal_after_70": true,
   "date": "2026-12-27",
   "recorded_at": "2026-12-27T07:58:06.662372+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3922",
+  "league_name": "Men's International Friendly",
+  "match": "Qatar at Saudi Arabia",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T15:15:35.186908+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "735",
+  "league_name": "735",
+  "match": "Hibernian at Heart of Midlothian",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T15:15:35.186908+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3906",
+  "league_name": "3906",
+  "match": "Auckland FC at Melbourne City FC",
+  "final": "3:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T15:15:35.186908+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3906",
+  "league_name": "3906",
+  "match": "Central Coast Mariners FC at Adelaide United FC",
+  "final": "3:0",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T15:15:35.186908+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18992",
+  "league_name": "A-League Women",
+  "match": "Central Coast Mariners at Adelaide United ",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T15:15:35.186908+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3901",
+  "league_name": "3901",
+  "match": "Sint-Truidense at Anderlecht",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T15:15:35.186908+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3931",
+  "league_name": "3931",
+  "match": "Palermo at Modena",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2026-12-27",
+  "recorded_at": "2026-12-27T15:15:35.186908+00:00",
   "backstop": true
  }
 ]
