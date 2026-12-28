@@ -15299,6 +15299,18 @@
     "first_goal_minute": 71,
     "first_goal_team": "Arsenal",
     "recorded_at": "2026-12-27T23:38:56.984201+00:00"
+   },
+   {
+    "match": "Qatar at Saudi Arabia",
+    "league": "3922",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-28T03:21:56.320200+00:00"
    }
   ],
   "generated_at": null
