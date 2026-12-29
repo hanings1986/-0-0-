@@ -15314,5 +15314,23 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-29": {
+  "date": "2026-12-29",
+  "rows": [
+   {
+    "match": "Wellington Phoenix at Melbourne Victory ",
+    "league": "A-League Women",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-29T12:58:56.763198+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
