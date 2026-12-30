@@ -15407,6 +15407,18 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-30T01:42:12.365592+00:00"
+   },
+   {
+    "match": "Perth Glory at Brisbane Roar",
+    "league": "A-League Women",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "Perth Glory",
+    "recorded_at": "2026-12-30T08:43:36.724782+00:00"
    }
   ],
   "generated_at": null

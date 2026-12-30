@@ -2,16 +2,6 @@
  {
   "league_id": "3933",
   "league_name": "3933",
-  "match": "RKC Waalwijk at Jong FC Utrecht",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T01:26:00.647313+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3933",
-  "league_name": "3933",
   "match": "FC Den Bosch at Roda JC Kerkrade",
   "final": "3:0",
   "goal_after_70": true,
@@ -7984,6 +7974,16 @@
   "goal_after_70": true,
   "date": "2026-12-30",
   "recorded_at": "2026-12-30T01:42:12.365592+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "18992",
+  "league_name": "A-League Women",
+  "match": "Perth Glory at Brisbane Roar",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-30",
+  "recorded_at": "2026-12-30T08:43:36.724782+00:00",
   "backstop": true
  }
 ]
