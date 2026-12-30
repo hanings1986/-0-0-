@@ -15332,5 +15332,83 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-30": {
+  "date": "2026-12-30",
+  "rows": [
+   {
+    "match": "Manchester City at Everton",
+    "league": "Premier League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T01:42:12.365592+00:00"
+   },
+   {
+    "match": "Wolverhampton Wanderers at Watford",
+    "league": "EFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T01:42:12.365592+00:00"
+   },
+   {
+    "match": "Shrewsbury Town at Newport County",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T01:42:12.365592+00:00"
+   },
+   {
+    "match": "Cheltenham Town at Northampton Town",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 74,
+    "first_goal_team": "Northampton Town",
+    "recorded_at": "2026-12-30T01:42:12.365592+00:00"
+   },
+   {
+    "match": "Bristol Rovers at Port Vale",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 88,
+    "first_goal_team": "Port Vale",
+    "recorded_at": "2026-12-30T01:42:12.365592+00:00"
+   },
+   {
+    "match": "Salford City at Rochdale",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T01:42:12.365592+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
