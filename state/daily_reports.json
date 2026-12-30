@@ -15422,5 +15422,95 @@
    }
   ],
   "generated_at": null
+ },
+ "2026-12-31": {
+  "date": "2026-12-31",
+  "rows": [
+   {
+    "match": "AFC Bournemouth at Crystal Palace",
+    "league": "Premier League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:2",
+    "goal_after_70": true,
+    "first_goal_minute": 72,
+    "first_goal_team": "AFC Bournemouth",
+    "recorded_at": "2026-12-30T22:30:43.976795+00:00"
+   },
+   {
+    "match": "Heart of Midlothian at St Johnstone",
+    "league": "SPFL Premiership",
+    "tier": 2,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T22:30:43.976795+00:00"
+   },
+   {
+    "match": "Santos at América",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T22:30:43.976795+00:00"
+   },
+   {
+    "match": "FC Juárez at Tijuana",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T22:30:43.976795+00:00"
+   },
+   {
+    "match": "Maranhao at Sampaio Corrêa",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T22:30:43.976795+00:00"
+   },
+   {
+    "match": "Uniao Barbarense at Ponte Preta",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T22:30:43.976795+00:00"
+   },
+   {
+    "match": "Palmeira at Treze",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-30T22:30:43.976795+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
