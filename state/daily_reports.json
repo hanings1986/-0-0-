@@ -15536,5 +15536,23 @@
    }
   ],
   "generated_at": null
+ },
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "rows": [
+   {
+    "match": "Estrela at Felgueiras 1932",
+    "league": "Taca de Portugal",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "2:0",
+    "goal_after_70": true,
+    "first_goal_minute": 72,
+    "first_goal_team": "Felgueiras 1932",
+    "recorded_at": "2026-12-31T18:16:33.425011+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }

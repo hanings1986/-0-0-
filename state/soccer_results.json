@@ -1,35 +1,5 @@
 [
  {
-  "league_id": "3916",
-  "league_name": "3916",
-  "match": "York City at Tranmere Rovers",
-  "final": "3:1",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
-  "league_id": "20115",
-  "league_name": "20115",
-  "match": "ADO Den Haag at Watburgia",
-  "final": "0:6",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
-  "league_id": "20115",
-  "league_name": "20115",
-  "match": "Ter Leede at PSV Eindhoven",
-  "final": "6:0",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
   "league_id": "750",
   "league_name": "750",
   "match": "Machida Zelvia at Cerezo Osaka",
@@ -7984,6 +7954,36 @@
   "goal_after_70": true,
   "date": "2026-12-31",
   "recorded_at": "2026-12-31T10:45:16.107787+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Fayha at Al Ettifaq",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T18:16:33.425011+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Hazem at Al Kholood",
+  "final": "1:3",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T18:16:33.425011+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "20922",
+  "league_name": "Taca de Portugal",
+  "match": "Estrela at Felgueiras 1932",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T18:16:33.425011+00:00",
   "backstop": true
  }
 ]
