@@ -15551,6 +15551,42 @@
     "first_goal_minute": 72,
     "first_goal_team": "Felgueiras 1932",
     "recorded_at": "2026-12-31T18:16:33.425011+00:00"
+   },
+   {
+    "match": "Correcaminos UAT at Atlético de San Luis",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-31T23:45:25.280467+00:00"
+   },
+   {
+    "match": "Tapatío at León",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-31T23:45:25.280467+00:00"
+   },
+   {
+    "match": "Necaxa at Querétaro",
+    "league": "Club Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2026-12-31T23:45:25.280467+00:00"
    }
   ],
   "generated_at": null
