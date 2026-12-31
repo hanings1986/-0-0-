@@ -1,75 +1,5 @@
 [
  {
-  "league_id": "3927",
-  "league_name": "3927",
-  "match": "Hannover 96 at Holstein Kiel",
-  "final": "4:0",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3927",
-  "league_name": "3927",
-  "match": "Karlsruher SC at TSV Eintracht Braunschweig",
-  "final": "4:2",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "Italian Serie B",
-  "match": "Benevento at Mantova",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Ascoli at Pisa",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3926",
-  "league_name": "3926",
-  "match": "Saint-Étienne at Pau",
-  "final": "3:3",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3926",
-  "league_name": "Ligue 2",
-  "match": "Grenoble at Red Star FC 93",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3915",
-  "league_name": "3915",
-  "match": "Reading at Burton Albion",
-  "final": "2:5",
-  "goal_after_70": true,
-  "date": "2026-12-12",
-  "recorded_at": "2026-12-12T16:00:20.458100+00:00",
-  "backstop": true
- },
- {
   "league_id": "3915",
   "league_name": "3915",
   "match": "Stockport County at Stevenage",
@@ -7984,6 +7914,76 @@
   "goal_after_70": false,
   "date": "2026-12-30",
   "recorded_at": "2026-12-30T22:30:43.976795+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "CRAC at Uberlândia",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T03:04:44.410210+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Passo Fundo at Caxias do Sul",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T03:04:44.410210+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "SE Gama at Goiatuba EC",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T03:04:44.410210+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "São Luiz-RS at Ypiranga",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T03:04:44.410210+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Campinense PB at ABC",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T03:04:44.410210+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "19834",
+  "match": "Guarany SE at ASA",
+  "final": "6:0",
+  "goal_after_70": true,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T03:04:44.410210+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "19834",
+  "league_name": "Club Friendly",
+  "match": "Ceilândia at Anápolis",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2026-12-31",
+  "recorded_at": "2026-12-31T03:04:44.410210+00:00",
   "backstop": true
  }
 ]
