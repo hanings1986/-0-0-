@@ -15521,6 +15521,18 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2026-12-31T03:04:44.410210+00:00"
+   },
+   {
+    "match": "Melbourne City at Central Coast Mariners",
+    "league": "A-League Women",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 71,
+    "first_goal_team": "Melbourne City",
+    "recorded_at": "2026-12-31T10:45:16.107787+00:00"
    }
   ],
   "generated_at": null
