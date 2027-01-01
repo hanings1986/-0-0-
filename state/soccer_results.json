@@ -1,347 +1,5 @@
 [
  {
-  "league_id": "660",
-  "league_name": "660",
-  "match": "Manta F.C. at Orense",
-  "final": "4:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "770",
-  "league_name": "770",
-  "match": "Charlotte FC at New England Revolution",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "770",
-  "league_name": "770",
-  "match": "St. Louis CITY SC at Vancouver Whitecaps",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3929",
-  "league_name": "3929",
-  "match": "Real España at Club Deportivo Olimpia",
-  "final": "4:2",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3943",
-  "league_name": "3943",
-  "match": "Internacional Santa Tecla at Luis Ángel Firpo",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3943",
-  "league_name": "3943",
-  "match": "CD FAS at Isidro Metapán",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "700",
-  "league_name": "700",
-  "match": "Brentford at Fulham",
-  "final": "0:2",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "700",
-  "league_name": "700",
-  "match": "Newcastle United at Ipswich Town",
-  "final": "0:3",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "700",
-  "league_name": "700",
-  "match": "Leeds United at Liverpool",
-  "final": "0:0",
-  "goal_after_70": false,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true,
-  "expired": true
- },
- {
-  "league_id": "700",
-  "league_name": "700",
-  "match": "Chelsea at Manchester City",
-  "final": "3:3",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3921",
-  "league_name": "3921",
-  "match": "CD Sabadell at Cádiz",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3921",
-  "league_name": "3921",
-  "match": "Real Sociedad II at Real Oviedo",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3921",
-  "league_name": "LALIGA 2",
-  "match": "RC Celta Fortuna at Las Palmas",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "730",
-  "league_name": "730",
-  "match": "Sassuolo at Lecce",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "730",
-  "league_name": "730",
-  "match": "Bologna at Como",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Palermo at Cesena",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true,
-  "expired": true
- },
- {
-  "league_id": "3931",
-  "league_name": "3931",
-  "match": "Vicenza at Sampdoria",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "720",
-  "league_name": "720",
-  "match": "FC Augsburg at Borussia Dortmund",
-  "final": "4:2",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "720",
-  "league_name": "720",
-  "match": "RB Leipzig at FC Cologne",
-  "final": "4:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "720",
-  "league_name": "720",
-  "match": "SV Elversberg at SC Paderborn 07",
-  "final": "1:4",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "720",
-  "league_name": "720",
-  "match": "1. FC Union Berlin at VfB Stuttgart",
-  "final": "2:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "720",
-  "league_name": "720",
-  "match": "Eintracht Frankfurt at Borussia Mönchengladbach",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3927",
-  "league_name": "3927",
-  "match": "Energie Cottbus at Dynamo Dresden",
-  "final": "3:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "710",
-  "league_name": "710",
-  "match": "Paris FC at Paris Saint-Germain",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "710",
-  "league_name": "710",
-  "match": "Strasbourg at Angers",
-  "final": "1:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "710",
-  "league_name": "Ligue 1",
-  "match": "Troyes at Brest",
-  "final": "0:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "710",
-  "league_name": "710",
-  "match": "Le Mans at Le Havre AC",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "710",
-  "league_name": "710",
-  "match": "Lens at Nice",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "715",
-  "league_name": "715",
-  "match": "Santa Clara at Estoril",
-  "final": "2:0",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "715",
-  "league_name": "715",
-  "match": "Rio Ave at Maritimo",
-  "final": "1:2",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "715",
-  "league_name": "715",
-  "match": "Sporting CP at Gil Vicente",
-  "final": "0:4",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3946",
-  "league_name": "3946",
-  "match": "Galatasaray at Eyupspor",
-  "final": "0:4",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3901",
-  "league_name": "3901",
-  "match": "Lommel SK at KV Kortrijk",
-  "final": "1:1",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
-  "league_id": "3901",
-  "league_name": "3901",
-  "match": "Antwerp at RAAL La Louvière",
-  "final": "2:2",
-  "goal_after_70": true,
-  "date": "2026-12-13",
-  "recorded_at": "2026-12-13T06:22:43.381274+00:00",
-  "backstop": true
- },
- {
   "league_id": "3901",
   "league_name": "3901",
   "match": "Cercle Brugge KSV at Waasland-Beveren",
@@ -7984,6 +7642,346 @@
   "goal_after_70": true,
   "date": "2027-01-01",
   "recorded_at": "2027-01-01T12:49:11.979732+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Wolverhampton Wanderers at Millwall",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Portsmouth at Birmingham City",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "West Ham United at Bristol City",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Blackburn Rovers at Derby County",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Preston North End at Middlesbrough",
+  "final": "7:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Lincoln City at Norwich City",
+  "final": "3:0",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Cardiff City at Southampton",
+  "final": "2:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Charlton Athletic at Swansea City",
+  "final": "3:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Queens Park Rangers at Watford",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Stoke City at West Bromwich Albion",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Bolton Wanderers at Wrexham",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3914",
+  "league_name": "3914",
+  "match": "Sheffield United at Burnley",
+  "final": "4:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Fateh at Abha",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Ahli at Neom SC",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "21231",
+  "league_name": "21231",
+  "match": "Al Hilal at Al Nassr",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "3915",
+  "match": "Peterborough United at AFC Wimbledon",
+  "final": "0:3",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "3915",
+  "match": "Notts County at Barnsley",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "3915",
+  "match": "Doncaster Rovers at Blackpool",
+  "final": "2:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "3915",
+  "match": "Stevenage at Bromley",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "EFL League One",
+  "match": "Oxford United at Leyton Orient",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "3915",
+  "match": "Milton Keynes Dons at Reading",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "EFL League One",
+  "match": "Huddersfield Town at Sheffield Wednesday",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "3915",
+  "match": "Bradford City at Wigan Athletic",
+  "final": "1:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3915",
+  "league_name": "3915",
+  "match": "Leicester City at Wycombe Wanderers",
+  "final": "0:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "EFL League Two",
+  "match": "Shrewsbury Town at Accrington Stanley",
+  "final": "1:0",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "EFL League Two",
+  "match": "Rotherham United at Colchester United",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "3916",
+  "match": "Oldham Athletic at Crewe Alexandra",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "3916",
+  "match": "Tranmere Rovers at Grimsby Town",
+  "final": "3:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "3916",
+  "match": "Barnet at Newport County",
+  "final": "2:0",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "3916",
+  "match": "Fleetwood Town at Port Vale",
+  "final": "0:1",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "3916",
+  "match": "Chesterfield at Rochdale",
+  "final": "0:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "EFL League Two",
+  "match": "Crawley Town at Swindon Town",
+  "final": "0:0",
+  "goal_after_70": false,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "3916",
+  "match": "Cheltenham Town at Walsall",
+  "final": "3:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
+  "backstop": true
+ },
+ {
+  "league_id": "3916",
+  "league_name": "3916",
+  "match": "Salford City at York City",
+  "final": "1:2",
+  "goal_after_70": true,
+  "date": "2027-01-01",
+  "recorded_at": "2027-01-01T20:36:56.431209+00:00",
   "backstop": true
  }
 ]

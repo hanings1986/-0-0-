@@ -15590,5 +15590,71 @@
    }
   ],
   "generated_at": null
+ },
+ "2027-01-02": {
+  "date": "2027-01-02",
+  "rows": [
+   {
+    "match": "Oxford United at Leyton Orient",
+    "league": "EFL League One",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 83,
+    "first_goal_team": "Leyton Orient",
+    "recorded_at": "2027-01-01T20:36:56.431209+00:00"
+   },
+   {
+    "match": "Huddersfield Town at Sheffield Wednesday",
+    "league": "EFL League One",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:1",
+    "goal_after_70": true,
+    "first_goal_minute": 75,
+    "first_goal_team": "Sheffield Wednesday",
+    "recorded_at": "2027-01-01T20:36:56.431209+00:00"
+   },
+   {
+    "match": "Shrewsbury Town at Accrington Stanley",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 92,
+    "first_goal_team": "Accrington Stanley",
+    "recorded_at": "2027-01-01T20:36:56.431209+00:00"
+   },
+   {
+    "match": "Rotherham United at Colchester United",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-01T20:36:56.431209+00:00"
+   },
+   {
+    "match": "Crawley Town at Swindon Town",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-01T20:36:56.431209+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
