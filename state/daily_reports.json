@@ -15771,5 +15771,95 @@
    "early_goal": 0,
    "goal_rate": 28.6
   }
+ },
+ "2027-01-03": {
+  "date": "2027-01-03",
+  "rows": [
+   {
+    "match": "Fulham at Nottingham Forest",
+    "league": "Premier League",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "1:0",
+    "goal_after_70": true,
+    "first_goal_minute": 73,
+    "first_goal_team": "Nottingham Forest",
+    "recorded_at": "2027-01-02T20:38:17.134011+00:00"
+   },
+   {
+    "match": "Valencia at Levante",
+    "league": "LALIGA",
+    "tier": 1,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T20:38:17.134011+00:00"
+   },
+   {
+    "match": "Jordan at Saudi Arabia",
+    "league": "Men's International Friendly",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T20:38:17.134011+00:00"
+   },
+   {
+    "match": "Exeter City at Gillingham",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 81,
+    "first_goal_team": "Exeter City",
+    "recorded_at": "2027-01-02T20:38:17.134011+00:00"
+   },
+   {
+    "match": "Bristol Rovers at Northampton Town",
+    "league": "EFL League Two",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T20:38:17.134011+00:00"
+   },
+   {
+    "match": "Hartlepool United at AFC Hornchurch",
+    "league": "National League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T20:38:17.134011+00:00"
+   },
+   {
+    "match": "Barrow at Forest Green Rovers",
+    "league": "National League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T20:38:17.134011+00:00"
+   }
+  ],
+  "generated_at": null
  }
 }
