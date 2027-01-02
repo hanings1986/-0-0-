@@ -15689,8 +15689,87 @@
     "first_goal_minute": null,
     "first_goal_team": null,
     "recorded_at": "2027-01-02T08:35:21.743246+00:00"
+   },
+   {
+    "match": "Al Shabab at Al Diriyah",
+    "league": "Saudi Pro League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T15:50:56.386695+00:00"
+   },
+   {
+    "match": "Al Khaleej at Al Qadsiah",
+    "league": "Saudi Pro League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T15:50:56.386695+00:00"
+   },
+   {
+    "match": "Real Sociedad II at Eibar",
+    "league": "LALIGA 2",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T15:50:56.386695+00:00"
+   },
+   {
+    "match": "Livingston at Greenock Morton",
+    "league": "SPFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T15:50:56.386695+00:00"
+   },
+   {
+    "match": "Ayr United at Queen's Park",
+    "league": "SPFL Championship",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": true,
+    "final": "0:0",
+    "goal_after_70": false,
+    "first_goal_minute": null,
+    "first_goal_team": null,
+    "recorded_at": "2027-01-02T15:50:56.386695+00:00"
+   },
+   {
+    "match": "Real Kashmir at Chanmari FC",
+    "league": "Indian Football League",
+    "tier": 3,
+    "alert_70": true,
+    "alert_80": false,
+    "final": "0:1",
+    "goal_after_70": true,
+    "first_goal_minute": 75,
+    "first_goal_team": "Real Kashmir",
+    "recorded_at": "2027-01-02T15:50:56.386695+00:00"
    }
   ],
-  "generated_at": null
+  "generated_at": "2027-01-02T15:51:10.111322+00:00",
+  "summary": {
+   "total": 14,
+   "goal_after_70": 4,
+   "clean_00": 10,
+   "early_goal": 0,
+   "goal_rate": 28.6
+  }
  }
 }
